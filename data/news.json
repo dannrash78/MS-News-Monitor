@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:43:24.797028+00:00",
+  "updated_at": "2026-12-01T23:38:53.842972+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -43,7 +43,7 @@
       "title": "FDA to review simplified infusion schedule for relapsing MS therapy",
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/25/fda-review-simplified-infusion-schedule-relapsing-ms-therapy/",
       "published_at": "Wed, 25 Nov 2026 15:30:25 +0000",
-      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/11/25/fda-review-simplified-infusion-schedule-relapsing-ms-therapy/\" title=\"FDA to review simplified infusion schedule for relapsing MS therapy\" rel=\"nofollow\"><img width=\"800\" height=\"533\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-800x533.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"A man sits in a chair receiving an IV infusion.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-800x533.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-380x253.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-768x512.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-1536x1024.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"167665\" /></a><p>The U.S. Food and Drug Administration (FDA) has agreed to review an application seeking approval of a simplified dosing schedule for starting treatment with Briumvi (ublituximab-xiiy) in adults with relapsing forms of multiple sclerosis (MS). The supplemental biologics license application (BLA) submitted by the therapy’s developer, TG Therapeutics, proposes combining the two initial infusions currently given [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/11/25/fda-review-simplified-infusion-schedule-relapsing-ms-therapy/\">FDA to review simplified infusion schedule for relapsing MS therapy</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
+      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/11/25/fda-review-simplified-infusion-schedule-relapsing-ms-therapy/\" title=\"FDA to review simplified infusion schedule for relapsing MS therapy\" rel=\"nofollow\"><img width=\"800\" height=\"533\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-800x533.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"A man sits in a chair receiving an IV infusion.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" loading=\"lazy\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-800x533.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-380x253.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-768x512.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621-1536x1024.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/11/iStock-1485546621.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"167665\" /></a><p>The U.S. Food and Drug Administration (FDA) has agreed to review an application seeking approval of a simplified dosing schedule for starting treatment with Briumvi (ublituximab-xiiy) in adults with relapsing forms of multiple sclerosis (MS). The supplemental biologics license application (BLA) submitted by the therapy’s developer, TG Therapeutics, proposes combining the two initial infusions currently given [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/11/25/fda-review-simplified-infusion-schedule-relapsing-ms-therapy/\">FDA to review simplified infusion schedule for relapsing MS therapy</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
       "kind": "news",
       "score": 100,
       "topics": [
@@ -425,6 +425,26 @@
       "status": "new"
     },
     {
+      "id": "39f10fe0766df0ac",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Home-based Spinal Cord Stimulation for Hand & Arm Function in MS",
+      "url": "https://clinicaltrials.gov/study/NCT07673354",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "summary": "This is a pilot study designed to test the feasibility of in-home, non-invasive (transcutaneous, applied by surface electrodes over the skin) electrical spinal cord stimulation combined with exercises for restoring upper extremity sensorimotor function in adults with multiple sclerosis.\n\nParticipants with multiple sclerosis and impaired upper extremity function will complete 8-weeks of hand/arm exercises combined with spinal cord stimulation performed at home with the help of a partner.\n\nThe investigators hypothesize that:\n\n1. in-home transcutaneous spinal cord stimulation combined with hand/arm exercises will be feasible and acceptable by participants\n2. in-home transcutaneous spinal cord stimulation combined with hand/arm exercises will lead to improvements in upper extremity function after 8-weeks\n3. in-home transcutaneous spinal cord stimulation combined with therapy will lead to improvements in symptoms related to quality of life (pain, spasticity, and bladder symptoms)",
+      "kind": "clinical_trial",
+      "external_id": "NCT07673354",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
       "id": "dca2138018b53fc4",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -513,6 +533,65 @@
       "topics": [
         "treatment",
         "research",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "57002dba1dc63868",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study of Ocrelizumab Administered Subcutaneously in Participants With Multiple Sclerosis Who Switch From an Approved Anti-CD20 Therapy",
+      "url": "https://clinicaltrials.gov/study/NCT07609719",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary": "The purpose of this study is to assess the imaging biomarkers, patient outcomes, safety, tolerability, and treatment satisfaction of ocrelizumab (OCR) combined with recombinant human hyaluronidase (rHuPH20) administered subcutaneously (SC) in participants with relapsing multiple sclerosis (RMS) or primary progressive multiple sclerosis (PPMS) after switching from another anti-cluster of differentiation 20 (aCD20) therapy approved for RMS (ofatumumab SC, ublituximab-xiiy intravenous \\[IV\\], ocrelizumab IV) or PPMS (ocrelizumab IV).",
+      "kind": "clinical_trial",
+      "external_id": "NCT07609719",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research",
+        "diagnosis"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "10ebe6b613f8cf6b",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Comprehensive Biomarker Profiling of Multiple Sclerosis Patient Biofluids",
+      "url": "https://clinicaltrials.gov/study/NCT07964060",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary": "Multiple sclerosis (MS) is a chronic, immune-mediated, neuroinflammatory, and neurodegenerative disease of the central nervous system characterized by demyelination, axonal damage, and progressive neurological disability. The disease presents with different disease courses, including relapsing-remitting MS (RRMS), secondary progressive MS (SPMS), and primary progressive MS (PPMS), each with distinct disease trajectories and treatment responses. While RRMS is initially characterized by episodes of neurological dysfunction followed by recovery, progressive forms of MS involve continuous worsening, with or without previous relapses. Currently, diagnosis is based on clinical assessment, supported by magnetic resonance imaging (MRI) findings, the presence of oligoclonal bands in the cerebrospinal fluid (CSF), and the exclusion of conditions that may mimic the disease. However, there remains a critical need for reliable biomarkers that reflect early disease activity, predict conversion to progressive forms, and monitor treatment response. Neurofilament light chain (NfL), a marker of axonal damage, has emerged as a promising candidate, demonstrating utility in both CSF and plasma for disease monitoring and predicting relapse or progression. Additional candidate biomarkers currently under investigation include glial fibrillary acidic protein (GFAP), which reflects astrocyte activation and correlates with progressive MS phenotypes, and chitinase-3-like protein 1 (CHI3L1), associated with disease activity and prognosis. Cytokines such as IL-6, IL-17, and IFN-gamma have also been implicated in the pathogenesis of MS and may serve as markers of immune activation. The emerging role of type I interferon signaling, particularly IFN-alpha, in modulating neuroinflammation and neurodegeneration in MS deserves further exploration. To this end, we intend to conduct a comprehensive profiling of neuroinflammatory and neurodegenerative biomarkers, including IFN-alpha-associated pathways, in plasma and CSF samples from clinically characterized MS patients and matched healthy controls. This study will support the validation of IFN-alpha pathway activation as a therapeutic target and explore its association with disease phenotype and progression. Furthermore, correlations between biomarker levels and available clinical data will provide insights into potential diagnostic and prognostic biomarkers for MS, facilitating future therapeutic development",
+      "kind": "clinical_trial",
+      "external_id": "NCT07964060",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research",
+        "diagnosis"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "e7a7840f5ba82ec0",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Cognitive Rehabilitation of Deficits in Patients With Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT06964581",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary": "Non-Inferiority Study, Post-Market Clinical Investigation with a Device, Single-Blind Randomized Controlled Trial in a Cohort of Patients Diagnosed with Multiple Sclerosis (MS).\n\nThe aim of the study is to assess whether a computer-based cognitive treatment delivered via telerehabilitation produces effects from T0 to T1 that are not inferior to those of an in-person treatment on sustained attention in a cohort of patients with MS.\n\nThe secondary objective is to evaluate the effects of telerehabilitation compared to the same treatment delivered in person on attentional shifting, memory, executive functions, and daily functioning (including cognitive fatigue, quality of life, and mood) in patients with MS.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06964581",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "rehabilitation",
         "symptoms",
         "quality_of_life"
       ],
@@ -1015,6 +1094,24 @@
       "status": "new"
     },
     {
+      "id": "6a68c45f1d3d7731",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Comparative PK, PD, Efficacy, and Safety Assessment of the Proposed Ocrelizumab Biosimilar CYB704 and Ocrevus in Participants With Relapsing Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT06847724",
+      "published_at": "2026-11-13T00:00:00+00:00",
+      "summary": "The goal of this clinical trial is to learn if drug CYB704, a proposed biosimilar to Ocrevus, works to treat multiple sclerosis in the same way as the reference product Ocrevus(R).\n\nThe main questions it aims to answer are:\n\n* Is CYB704 distributed in the body in the same way as the reference product (demonstration of pharmacokinetic (PK) similarity)?\n* Does have CYB704 the same treatment effect and side effects as the reference product?\n\nResearchers will compare CYB704 to a Ocrevus (Ocrevus-US and Ocrevus-EU). Participants will:\n\n* Take drug CYB704 or Ocrevus (Ocrevus-US and Ocrevus-EU)\n* Visit the clinic for at least 15 treatment visits, checkups and tests\n* Will undergo regular magnetic resonance imaging (MRI) examinations",
+      "kind": "clinical_trial",
+      "external_id": "NCT06847724",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
       "id": "265dd5349d5050bc",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1398,6 +1495,25 @@
       "status": "new"
     },
     {
+      "id": "676ae43ab9f88869",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Individualised Cryoneurolysis to Treat Pain in the Context of Spasticity in the Upper and Lower Extremities",
+      "url": "https://clinicaltrials.gov/study/NCT07303582",
+      "published_at": "2026-11-05T00:00:00+00:00",
+      "summary": "Spasticity is an umbrella term for impairments of muscle tone and control in people with damage to the brain and spinal cord. It is highly prevalent and results in pain, stiffness, and contribute to difficulties in activities of daily living. Current treatment options are limited, and many people experience only partial reduction in spasticity and frequent repeated treatments are needed.\n\nCryoneurolysis is a medical technique which involves the controlled freezing of the nerves. It has been approved in the UK for the treatment of pain in the context of spasticity through the targeting of nerves which control problematic muscles. Oxford University Hospitals NHS Foundation Trust has been offering this treatment routinely since January 2024. This pilot study aims to improve the understanding of the potential effectiveness of this treatment and its potential side effects when compared with a more commonly used treatment (Botulinum Toxin).\n\nParticipants will be randomly allocated to receive usual care with Botulinum Toxin (control group) or usual care with Cryoneurolysis (intervention group). The investigators will assess pain, goal attainment, side effects, spasticity, disability and independence in daily activities, and movement of the arm and leg. Assessments will be at baseline and then 6-, 12-, 18-, and 24-weeks following treatment. Participants who are randomised to the control group will have the opportunity to receive cryoneurolysis treatment after the 12 week follow up assessment.\n\nThe results of this study will help to guide future studies to examine the effectiveness of this treatment.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07303582",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research",
+        "symptoms"
+      ],
+      "status": "new"
+    },
+    {
       "id": "134283b46ff29dea",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1505,25 +1621,6 @@
       "score": 100,
       "topics": [
         "clinical_trial",
-        "research",
-        "diagnosis"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "57002dba1dc63868",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study of Ocrelizumab Administered Subcutaneously in Participants With Multiple Sclerosis Who Switch From an Approved Anti-CD20 Therapy",
-      "url": "https://clinicaltrials.gov/study/NCT07609719",
-      "published_at": "2026-10-30T00:00:00+00:00",
-      "summary": "The purpose of this study is to assess the imaging biomarkers, patient outcomes, safety, tolerability, and treatment satisfaction of ocrelizumab (OCR) combined with recombinant human hyaluronidase (rHuPH20) administered subcutaneously (SC) in participants with relapsing multiple sclerosis (RMS) or primary progressive multiple sclerosis (PPMS) after switching from another anti-cluster of differentiation 20 (aCD20) therapy approved for RMS (ofatumumab SC, ublituximab-xiiy intravenous \\[IV\\], ocrelizumab IV) or PPMS (ocrelizumab IV).",
-      "kind": "clinical_trial",
-      "external_id": "NCT07609719",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
         "research",
         "diagnosis"
       ],
@@ -1777,100 +1874,6 @@
         "rehabilitation",
         "symptoms",
         "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "dbc8ff1df22ac48f",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "The HIt HArd and hiT Early in Multiple Sclerosis Trial",
-      "url": "https://clinicaltrials.gov/study/NCT07517185",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "summary": "The HiHat trial is a Phase 2 study aimed at evaluating the safety and feasibility of sequential treatment with rituximab and cladribine in patients with relapsing-remitting multiple sclerosis (RRMS). The study follows a prospective, open-label, single-arm design, with 60 RRMS patients receiving both treatments in a controlled regimen: two cycles of rituximab (1,000 mg each, biweekly) followed by two cycles of cladribine (30 mg per cycle for three days per cycle) spaced one month apart. Participants are monitored over 24 months through clinical assessments, MRI, and biomarker analyses. The primary objective is to evaluate whether the rate of serious adverse events (SAE) is acceptably low. Secondary objectives include assessing impacts on MRI lesion count, relapse rates, disability progression, quality of life, and safety.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07517185",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research",
-        "diagnosis",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "442a14d555d37707",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Placebo Controlled Study to Assess the Efficacy and Safety of Rapamycin in Drug Resistant Epilepsy Associated With Tuberous Sclerosis Complex",
-      "url": "https://clinicaltrials.gov/study/NCT05534672",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "summary": "The purpose of the RaRE-TS study is to determine safety, tolerability and efficacy of rapamycin versus placebo in a drug resistant epilepsy associated with tuberous sclerosis complex (TSC).",
-      "kind": "clinical_trial",
-      "external_id": "NCT05534672",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "58a5acc8005110c4",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Safety and Efficacy Study Evaluating CTX112 in Subjects With Refractory Neurologic Autoimmune Disease",
-      "url": "https://clinicaltrials.gov/study/NCT07804004",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "summary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1/2 trial evaluating the safety and preliminary efficacy of CTX112 in adult participants with neurological autoimmune diseases (AIDs), including Progressive Multiple Sclerosis, relapsing Neuromyelitis Optica Spectrum Disorder, relapsing Myelin Oligodendrocyte Glycoprotein Antiody-Associated Disease, refractory AutoImmune Encephalitis, and refractory Stiff Person Syndrome",
-      "kind": "clinical_trial",
-      "external_id": "NCT07804004",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "067b4c8c0db1788a",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Virtual Reality - Gamma Sensory Stimulation for Improving Fatigue in People With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07310862",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "summary": "This is a double-blind, parallel, randomized, sham-controlled pilot study evaluating the safety, feasibility, and efficacy of Gamma Sensory Stimulation (GSS) delivered via a Virtual Reality (VR) headset in individuals with Multiple Sclerosis (MS) who experience moderate to severe fatigue. Participants will be randomized (1:1) to 4 weeks of active GSS or sham stimulation, followed by a 4-week post-treatment follow-up. The primary objective is to determine whether GSS reduces fatigue, measured by the Modified Fatigue Impact Scale (MFIS). Secondary outcomes include additional fatigue scales, cognitive performance, quality-of-life measures, tolerability and safety.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07310862",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "symptoms"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "f0dd908a5000cf20",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Targeting Residual Activity By Precision, Biomarker-Guided Combination Therapies of Multiple Sclerosis (TRAP-MS)",
-      "url": "https://clinicaltrials.gov/study/NCT03109288",
-      "published_at": "2026-10-20T00:00:00+00:00",
-      "summary": "Background:\n\nIn people with multiple sclerosis (MS), brain and cerebrospinal fluid (CSF) biomarkers indicate inflammation or disease. Researchers want to see if 4 drugs given alone or combined affect MS biomarkers. They want to see if a change in biomarker levels can predict which drugs a person with MS might respond to.\n\nObjective:\n\nTo see if signs of inflammation in CSF help predict a person s response to different drugs.\n\nEligibility:\n\nPeople ages 18 and older who:\n\n* Are in protocol 09-I-0032\n* Have progressive MS\n* Can stand and walk a few steps\n* Take an MS drug\n\nDesign:\n\nParticipants will be screened in protocol 09-I-0032.\n\nParticipants will take 1 of the 4 study drugs. Researchers will call after 1 month to see how they are doing. Some will start a second drug. They may take each drug or combination for up to 18 months.\n\nParticipants will have 2 visits a year for up to 6 years. Visits include:\n\n* Medical history\n* Physical exam\n* Blood and heart tests\n* X-rays and scans\n* Eye exam and tear collection\n* Lumbar puncture: A needle inserted between back bones removes some CSF.\n* Lymphocytapheresis: Blood is removed through a needle in one arm and run through a machine. The blood is returned through a needle in the other arm.\n* A sensor on the forehead records blood flow and oxygen use.\n* Participants may get a device for testing at home.\n\nParticipants will stop taking the drugs if they have taken 2 drugs together for 18 months or if they do not do well on the drugs.\n\nParticipants will be called 3 months later to see how they are doing.",
-      "kind": "clinical_trial",
-      "external_id": "NCT03109288",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "research",
-        "diagnosis"
       ],
       "status": "new"
     }

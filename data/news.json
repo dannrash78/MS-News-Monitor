@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:38:53.842972+00:00",
+  "updated_at": "2026-12-03T04:46:19.243351+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -766,6 +766,25 @@
         "research",
         "rehabilitation",
         "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "61f9e775d3e384a5",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Neurorehabilitation of Cognitive Deficits in Multiple Sclerosis Using an Adaptive Cognitive Exergame",
+      "url": "https://clinicaltrials.gov/study/NCT07086950",
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "summary": "Approximately 2.8 million people worldwide suffer from multiple sclerosis (MS). In 40 to 70% of cases, individuals with MS experience cognitive impairments that significantly interfere with their personal lives, careers, and quality of life. Current pharmacological and neurorehabilitation treatment options do not adequately reduce cognitive deficits. The absence of standards of care in Switzerland or internationally regarding cognitive neurorehabilitation in MS highlights the need for effective interventions with lasting effects.\n\nTo address this need, we are exploring different approaches to support and improve cognitive impairments through training exercises using computerized tools. Traditionally, these exercises are in paper-and-pencil format, consisting of tests, puzzles, and memory tasks. While this approach is useful, computerized tools now allow us to offer more playful, interactive, and engaging approaches.\n\nIn this study, we are examining the effect of serious video games (a medical device) on cognitive deficits related to MS. The serious video games we are testing have already been evaluated at CHUV in individuals with MS and cognitive impairments. This recent study demonstrated the feasibility and safety of using these games in people with MS. With the current study, we aim to test these tools on a larger scale in order to better understand their effects on cognitive functions. More specifically, we seek to determine which of the two proposed interventions provides the greatest cognitive benefits.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07086950",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "rehabilitation",
+        "quality_of_life"
       ],
       "status": "new"
     },
@@ -1854,26 +1873,6 @@
         "regulatory",
         "research",
         "diagnosis"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "fceb162322b6a6cc",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "The Effects of Synchronous and Asynchronous Pilates Training Based on Telerehabilitation on Core Stabilization, Balance, Cognitive Functions, and Quality of Life in Individuals With Multiple Sclerosis: A Single-Blind Randomized Controlled Trial",
-      "url": "https://clinicaltrials.gov/study/NCT07893925",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "summary": "This study will compare live video-based and prerecorded video-based Pilates programs in 38 adults aged 18-65 years with multiple sclerosis. Participants will be randomly assigned to one of two groups. The live-session group will exercise with a physiotherapist twice a week for eight weeks, with sessions lasting 45-60 minutes. The prerecorded-video group will follow an exercise program matched in intensity and progressed every two weeks, using an exercise tracking form. Trunk muscle performance, balance, thinking and memory, and quality of life will be assessed before and after the program. The study aims to determine whether live supervision provides additional benefits compared with prerecorded exercise videos.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07893925",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
       ],
       "status": "new"
     }

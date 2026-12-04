@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:46:19.243351+00:00",
+  "updated_at": "2026-12-04T05:49:31.391869+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -338,6 +338,23 @@
       "status": "new"
     },
     {
+      "id": "40606e8317d70f8b",
+      "source_id": "ms-news-today",
+      "source": "Multiple Sclerosis News Today",
+      "title": "Cognitive function remains stable in MS patients on oral treatment",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/cognitive-function-remains-stable-ms-patients-oral-therapy/",
+      "published_at": "Thu, 03 Dec 2026 13:00:40 +0000",
+      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/cognitive-function-remains-stable-ms-patients-oral-therapy/\" title=\"Cognitive function remains stable in MS patients on oral treatment\" rel=\"nofollow\"><img width=\"800\" height=\"552\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/brain-link-800x552.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Illustration of a human brain surrounded by a network of interconnected dots and lines.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/brain-link-800x552.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/brain-link-380x262.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/brain-link-768x529.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/brain-link-1536x1059.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/brain-link.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"167026\" /></a><p>Cognitive function remained generally stable over one year of observation in a small group of adults with multiple sclerosis (MS) receiving the approved oral therapy cladribine (sold as Mavenclad, with generics available), according to a real-world study in the U.S. Some participants also scored higher on tests of memory and information processing speed, although the [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/cognitive-function-remains-stable-ms-patients-oral-therapy/\">Cognitive function remains stable in MS patients on oral treatment</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
+      "kind": "news",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
       "id": "e98e477bcfea28eb",
       "source_id": "ms-news-today",
       "source": "Multiple Sclerosis News Today",
@@ -631,6 +648,46 @@
         "treatment",
         "regulatory",
         "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "f67161c34bdca6f0",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "FES: Effect on Walking in the Real World and Participation in Daily Life in People With Multiple Sclerosis.",
+      "url": "https://clinicaltrials.gov/study/NCT07706114",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "summary": "Multiple sclerosis (MS) is a chronic, neurodegenerative disease and the most common cause of non- traumatic disability in young adults. Foot drop, arising from MS-induced muscle weakness, leads to impaired mobility, increased fall risk, reduced overall physical activity and reduced health-related quality of life. Functional electrical stimulation (FES) represents a revolutionary approach for addressing gait mobility challenges in MS and evolution in the technology has greatly improved its design, comfort, and functionality. Despite its proven benefits, FES is underutilized in MS clinical practice and lacks a comprehensive assessment of its long-term effectiveness and impact in real-world applications. Study objectives are to evaluate the utility of FES for improving function and real-world outcomes in people with MS (PwMS) who have gait impairments. Study design: 4-month randomized controlled trial (RCT) (n=70 PwMS) evaluating FES efficacy. Group 1: 4M FES; Group 2: 4M sham stimulation, followed by both groups: 4M FES, then 1M (no-FES) follow-up assessing carryover. We will assess gait quality, muscle function, physical activity, and FES adoption factors, with covariates including age, sex, MS severity, MS symptoms, biomechanical factors, and device usage patterns.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07706114",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "c1f21ca2eff4b0d4",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Assessing Changes in Multi-parametric MRI in Patients With Acute Demyelinating Lesions Taking Clemastine Fumarate as a Myelin Repair Therapy",
+      "url": "https://clinicaltrials.gov/study/NCT06065670",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "summary": "The clinical trial is intended to assess for clinical evidence of Clemastine Fumarate as a myelin repair therapy in patients with acute inflammatory injury-causing demyelination as measured by multi-parametric MRI assessments.\n\nNo reparative therapies exist for the treatment of acute demyelinating lesions. Clemastine fumarate was identified along with a series of other antimuscarinic medications as a potential remyelinating agent using the micropillar screen (BIMA) developed at the University of California, San Francisco (UCSF). Following in vivo validation, an FDA IND exemption was granted to investigate clemastine for the treatment of multiple sclerosis in the context of chronic optic neuropathy. That pilot study was recently completed and is the first randomized control trial documenting efficacy for a putative remyelinating agent for the treatment of MS. The preselected primary efficacy endpoint (visual evoked potential) was met and a strong trend to benefit was seen for the principal secondary endpoint assessing function (low contrast visual acuity). That trial number was 13-11577.\n\nThis study seeks to follow up on that study and examine clemastine fumarate's protective and reparative effects in the context of acute demyelinating brain lesions as imaged by multi-parametric MRI assessments. The investigators will be assessing the effects of clemastine fumarate as a remyelinating therapy and assessing its effect on MRI metrics of lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination.\n\nIn addition to using conventional multi-parametric MRI assessments, this study will also evaluate a new MRI technique called Ultrashort Echo Time (UTE) MRI to assess the effects of clemastine fumarate as a remyelinating therapy of acute lesions found in patients with a confirmed diagnosis of acute inflammatory injury-causing demyelination and compare it to the other assessments.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06065670",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research",
+        "diagnosis"
       ],
       "status": "new"
     },
@@ -1054,6 +1111,27 @@
         "research",
         "rehabilitation",
         "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "037991aa9915b065",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Mixed Reality for Upper Limb Rehabilitation in People With Multiple Sclerosis (VIRTUALDOMUS)",
+      "url": "https://clinicaltrials.gov/study/NCT06968676",
+      "published_at": "2026-11-16T00:00:00+00:00",
+      "summary": "Although virtual reality has attracted the attention of health professionals and neurorehabilitation field, research about mixed reality (MR) in people with neurological disorders, particularly multiple sclerosis (MS), is very limited. Furthermore, to our knowledge, studies about the effects of MR in upper limb (muscle strength and fatigability, coordination and dexterity, functionality and quality of life) in people with MS are nonexistent.\n\nThe main objective of our study are:\n\nTo know the clinical effects of mixed reality environments and re-training activities linked to their spaces (kitchen, bathroom, living room, bedroom and terrace-garden), designed for the treatment of upper limb impairments in people with MS, in combination with a conventional physiotherapy program, on manipulative skills, functionality and quality of life in people with MS.\n\nThe secundary objectives are:\n\nTo study the clinical effects on range of motion, muscle strength, coordination and manual dexterity, fatigue, functionality and quality of life in people with MS.\n\nTo analyze satisfaction and adherence to treatment, the occurrence of adverse effects and the level of workload perceived by participants.\n\nA double-blind randomized controlled trial is proposed. The sample will be randomly divided into two groups: the experimental group will receive treatment based on mixed reality for MMSS, designed by the research team and using Meta Quest 3.0 glasses, in combination with conventional physiotherapy; and the control group will receive the same conventional therapy. Both groups will receive 2 sessions/week, 60min/session, for 10 weeks. The mixed reality environments to be designed will be a kitchen, a bathroom, a living room, a bedroom and a terrace-garden, with the tasks to be performed in each location. The pre, post-treatment and one-month follow-up outcome measures will be: range of motion, manual grip strength, manual dexterity, fatigue, functionality, quality of life, satisfaction with the technology, adherence, adverse effects and perceived workload. A statistical comparison study will be carried out establishing as an inter-subject factor the group parameter and as intra-subject factors each of the measurements and the treated side.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06968676",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life"
       ],
       "status": "new"
     },
@@ -1796,83 +1874,6 @@
         "treatment",
         "regulatory",
         "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "21d246f6aa68d659",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Effect of a Mobile Health App on Pain and Quality of Life in Patients With Neuropathic Pain in Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT06982742",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS) is a chronic autoimmune disease affecting the central nervous system, leading to inflammation, neurodegeneration, and a range of physical and invisible symptoms. Among these, neuropathic pain significantly impairs quality of life but is often overlooked. Neuropathic pain in MS is associated with increased central sensitivity, neuroinflammation, and lifestyle factors such as unhealthy diet, physical inactivity, poor sleep, stress, and smoking. While pharmacological treatments are commonly used, they often provide limited long-term relief and may carry risks such as dependence and side effects.\n\nGrowing evidence highlights the importance of non-pharmacological, self-management interventions that promote lifestyle changes. Digital health technologies, particularly mobile health (mHealth) applications, have emerged as accessible tools to support self-management, allowing individuals to take an active role in managing their symptoms and improving their well-being. However, existing mHealth applications often lack scientifically validated content, do not specifically address neuropathic pain, and have limited user-centered design features.\n\nThis study aims to develop a self-management-based mHealth application tailored for patients with MS experiencing neuropathic pain. Grounded in Bandura's Social Cognitive Theory, the application will provide educational content, symptom tracking, goal-setting tools, and behavior change strategies covering topics such as nutrition, physical activity, sleep hygiene, stress management, and smoking cessation. The application seeks to improve self-efficacy, reduce pain intensity, and enhance quality of life.\n\nThe study will be conducted as a randomized controlled trial. Participants will be randomly assigned to an intervention group (using the mHealth application for eight weeks) or a control group (receiving standard care). Primary outcomes include changes in pain intensity and quality of life. The study hypothesizes that using the mobile application will reduce pain intensity and improve quality of life compared to standard care.\n\nAdditionally, the study sets measurable success criteria for the development and evaluation of the application, including expert and user evaluations of content quality, usability, and user satisfaction. The findings aim to contribute to the literature on integrative pain management and demonstrate the",
-      "kind": "clinical_trial",
-      "external_id": "NCT06982742",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life",
-        "nutrition"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "cc71b98a78c6aa78",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "REAL-MS: Observational Database Study of AHSCT and MS Therapies",
-      "url": "https://clinicaltrials.gov/study/NCT07899502",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS) is a condition in which the immune system damages the brain and spinal cord. Treatments called disease-modifying therapies can reduce inflammation and disease activity. For some people with highly active MS, autologous haematopoietic stem cell transplantation (AHSCT) may be used. AHSCT uses a person's own blood-forming stem cells after treatment that suppresses the immune system.\n\nREAL-MS is an observational study that will collect and analyse information from routine clinical care to compare the longer-term effectiveness and safety of AHSCT with high-efficacy disease-modifying therapies for adults with MS. High-efficacy therapies include medicines such as alemtuzumab, cladribine, natalizumab, and anti-CD20 antibody treatments, as well as other high-efficacy disease-modifying therapies that may become available during the study.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07899502",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "8015da4faf844fb9",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Efficacy and Safety of Remibrutinib After Switching From Ocrelizumab in Participants Living With Relapsing Multiple Sclerosis.",
-      "url": "https://clinicaltrials.gov/study/NCT06846281",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "summary": "The purpose of this Phase 3b study is to assess the efficacy, safety and tolerability of remibrutinib after switching from ocrelizumab and compared to continuous ocrelizumab treatment, in patients living with relapsing multiple sclerosis (plwRMS).",
-      "kind": "clinical_trial",
-      "external_id": "NCT06846281",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "89d27c72508b9047",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Magnetic Resonance Imaging (MRI) to Evaluate Activity of Multiple Sclerosis (MS)",
-      "url": "https://clinicaltrials.gov/study/NCT00001248",
-      "published_at": "2026-10-26T00:00:00+00:00",
-      "summary": "Studies performed under 89-N-0045 are designed to examine the natural history of multiple sclerosis (MS) using MRI and immunological measures. In addition to studying the natural history of untreated patients, the natural history of patients receiving approved disease-modifying therapies of MS will be examined. In both cohorts of patients levels of disease activity on MRI will be compared with immunological characteristics in order to help identify disease mechanism. Patients with either definite MS (based either on clinical or combined clinical and MRI criteria) or with an initial presentation of neurological dysfunction consistent with MS will be studied longitudinally by MRI. Disease activity on MRI will be assessed using several MRI measures of disease activity including the number of contrast enhancing lesions, the overall burden of disease, brain atrophy and measures to assess axonal damage. Patients will be assessed clinically and correlations between immunological and genetic factors and disease activity as seen clinically or by MRI will be studied.\n\nA second cohort of patients starting the use of approved therapy will also be examined. Patients referred to NIH prior to beginning approved therapy will be assessed with a series of three monthly MRIs to determine the level of pretreatment disease activity. After beginning approved therapy under the direction of their private physician, patients will be followed similarly to the natural history cohort. Immunological and genetic findings will be accessed before and during therapy in order to help establish the mechanisms of action of the therapies and to identify mechanisms accounting for either a response or lack of response to therapy. Part of the collected samples willl be cryopreserved to provide respository for further studies focusing on detection of biomarkers indicative of disease state, disease stage or repsonse to therapies.\n\nAdditionally, a cohort of normal volunteers will be studied. The studies in the normal volunteers will be used to establish the most appropriate imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging and to provide normative immunological measures.",
-      "kind": "clinical_trial",
-      "external_id": "NCT00001248",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research",
-        "diagnosis"
       ],
       "status": "new"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:49:31.391869+00:00",
+  "updated_at": "2026-12-05T14:07:45.081319+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -437,6 +437,100 @@
       "topics": [
         "clinical_trial",
         "treatment",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "20751f5d97eb1d57",
+      "source_id": "ms-news-today",
+      "source": "Multiple Sclerosis News Today",
+      "title": "Off-label drug equally effective in MS with 6-month and 1-year dosing",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/",
+      "published_at": "Fri, 04 Dec 2026 18:45:54 +0000",
+      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/\" title=\"Off-label drug equally effective in MS with 6-month and 1-year dosing\" rel=\"nofollow\"><img width=\"800\" height=\"533\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-800x533.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"A nurse checks an intravenous treatment of a patient sitting in a chair and receiving an infusion in her left arm.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-800x533.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-380x253.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-768x512.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-1536x1024.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"167853\" /></a><p>Off-label treatment with rituximab once-yearly maintains disease control as effectively as every-six-month dosing in people with relapsing-remitting multiple sclerosis (RRMS), with most patients remaining free of flare-ups, new data from a large, late-stage clinical trial show. The findings come from RIDOSE-MS (NCT03979456), a randomized Phase 3 trial that compared the two dosing schedules in 205 [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/\">Off-label drug equally effective in MS with 6-month and 1-year dosing</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
+      "kind": "news",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "687ca9dd7367b6dc",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "potentiALS - Quality of Life Among Patients With Amyotrophic Lateral Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT06441448",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "Amyotrophic lateral sclerosis (ALS) is a rapidly progressing and disabling disease with the majority of patients dying 3-5 years after symptom onset. Given the high symptom burden, many patients and its caregivers are highly distressed. However, few programs to improve mental health for this patient group exist, and the sparse research implies that programs effective in other medical conditions may not be feasible in ALS patients. Therefore, it is highly needed to involve ALS patients, caregivers and medical staff as contributors into the development of such programs to meet the needs they really have.\n\nThe envisaged project has two aims: First, the investigators want to examine whether and how it is possible to involve ALS patients in the whole research process despite rapid disease progress and severe functional impairments. Second, the investigators are interested in how contributors (i.e., patients, caregivers and medical staff) would compile a concrete psychotherapeutic program, i.e., how they set priorities in terms of format, content and treatment techniques of such a program.\n\nThe investigators will closely collaborate with contributors across the whole project in designing the research process, planning assessment as well as interpreting and disseminating the findings. At the end of the study, the investigators will gather contributor feedback on their experience with the participatory approach.\n\nResults will provide important information on how ALS patients can be effectively involved in psychosocial intervention research. Identified priorites regarding psychotherapeutic programs will serve as concrete starting points to develop and test a disease-specific program within a subsequent study.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06441448",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "f38507cce451a8b0",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+      "url": "https://clinicaltrials.gov/study/NCT05635266",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "To collect, preserve, and/or distribute annotated biospecimens and associated medical data to institutionally approved, investigator-directed biomedical research to discover and develop new treatments, diagnostics, and preventative methods for specific and complex conditions.",
+      "kind": "clinical_trial",
+      "external_id": "NCT05635266",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research",
+        "diagnosis"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "36cbf60d771fdddd",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "The Effect of m-LSVT BIG and Pilates Training on Cognitive Status, Physical Performance, and Proprioception in Individuals With Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07968558",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "Multiple sclerosis (MS) is a chronic, demyelinating, and neurodegenerative disease of the central nervous system that profoundly affects the physical, cognitive, and social lives of individuals. Early onset, progressive course, and long survival time lead to significant limitations in daily living activities. While drug treatments play a significant role in symptom control, the complementary effect of physiotherapy and rehabilitation-based exercise programs is becoming increasingly important in MS management. Exercise-based approaches improve quality of life by demonstrating positive effects on muscle strength, balance, mobility, aerobic capacity, and cognitive functions. In this context, methods such as Pilates and Lee Silverman Voice Treatment-BIG (LSVT-BIG) are noteworthy. Pilates is an exercise method that strengthens trunk stabilization, increases flexibility and endurance, improves postural control, and can be safely applied in neurological diseases. LSVT-BIG, on the other hand, focuses on high-amplitude, intense, and repetitive movements, providing beneficial effects on motor performance and gait. Developed due to the challenges of the standard protocol, the modified LSVT-BIG (m-LSVT-BIG) program offers a more practical intervention option by combining clinical and home applications.\n\nThis project aims to comparatively examine the effects of modified LSVT-BIG and Pilates training on cognitive status, physical performance, and proprioception in individuals with MS.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07968558",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "00329db2923c3633",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Teriflunomide in Relapsing Multiple Sclerosis (RMS)",
+      "url": "https://clinicaltrials.gov/study/NCT04586010",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary": "A study to evaluate the efficacy and safety of fenebrutinib on disability progression and relapse rate in adult participants with RMS. Eligible participants will be randomized in a 1:1 ratio to receive either fenebrutinib or teriflunomide. At the end of the double-blind treatment (DBT) phase (after disclosure of the DBT results), the Sponsor will determine whether or not to initiate the open-label extension (OLE) phase of the study.",
+      "kind": "clinical_trial",
+      "external_id": "NCT04586010",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
         "research"
       ],
       "status": "new"
@@ -1779,101 +1873,6 @@
         "regulatory",
         "research",
         "symptoms"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "da469e3a3a4c58c8",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Efgartigimod for the Treatment of Acute Optic Neuritis",
-      "url": "https://clinicaltrials.gov/study/NCT06453694",
-      "published_at": "2026-10-28T00:00:00+00:00",
-      "summary": "The goal of this pilot clinical trial is to test efgartigimod alfa against placebo in adults with first-time optic neuritis (optic nerve inflammation). The main questions it aims to answer are:\n\n* Is it feasible to use efgartigimod alfa for optic neuritis?\n* Is it feasible to run a larger trial testing efgartigimod alfa in optic neuritis?\n* Does efgartigimod alfa work better than placebo in improving how quickly and how much vision returns?\n\nParticipants will:\n\n* have their vision and blood tested\n* be asked questions about their vision\n* will receive standard of care treatment with steroids regardless of whether they are receiving efgartigimod alfa or not\n* will have periodic visits over 6 months",
-      "kind": "clinical_trial",
-      "external_id": "NCT06453694",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "symptoms"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "06b18d29d18dbd63",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Phase 2 Basket Trial of Nab-sirolimus in Patients With Malignant Solid Tumors With Pathogenic Alterations in TSC1/TSC2 Genes (PRECISION 1)",
-      "url": "https://clinicaltrials.gov/study/NCT05103358",
-      "published_at": "2026-10-28T00:00:00+00:00",
-      "summary": "A Phase 2 multi-center open-label basket trial of nab-sirolimus for adult and adolescent patients with malignant solid tumors harboring pathogenic inactivating alterations in TSC1 or TSC2 genes",
-      "kind": "clinical_trial",
-      "external_id": "NCT05103358",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "5654d3c53ec97643",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Tai Chi Training for Persons With Multiple Sclerosis.",
-      "url": "https://clinicaltrials.gov/study/NCT07890974",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "summary": "Tai Chi combines strength and neuromuscular training with diaphragmatic breathing, attention, imagery and relaxation. After an initial learning period, participants can practise independently, potentially supporting self-efficacy and sustained self-management. Studies in chronic disease report benefits for physical function and psychological wellbeing.\n\nThe investigators will evaluate a 12-week Tai Chi rehabilitation programme in a clincial trial. The Multiple Sclerosis Impact Scale (MSIS-29) is the primary clinical outcome, reflecting the physical and psychological consequences of multiple sclerosis (MS). Assessments take place before training and at 12 weeks (the primary endpoint).\n\nThe study will address whether Tai Chi improves physical and mental health; reduces fatigue, anxiety, depression and pain; improves lower-limb strength, gait and balance; and improves quality of life and self-efficacy.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07890974",
-      "score": 100,
-      "topics": [
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "ea36780b4a629959",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Evaluating the Effects of the EXOPULSE Suit on Mobility, Walking Ability, and Balance in People With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07897760",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "summary": "This clinical research study is investigating whether the EXOPULSE Suit, a wearable device that delivers electrical stimulation, can help improve movement difficulties caused by spasticity in adults with multiple sclerosis (MS).\n\nThe main goal of the study is to evaluate the effect of the EXOPULSE Suit on functional mobility, with particular focus on walking ability and balance. The study will also assess the safety of the device by monitoring any adverse events that occur during the study.\n\nResearchers will additionally evaluate the effects of the EXOPULSE Suit on:\n\n* Pain\n* Hand and finger dexterity\n* Fatigue\n* Quality of life\n\nParticipants will be randomly assigned to receive one of the stimulation programs being evaluated in the study. Some participants may receive a sham (placebo) stimulation. Neither the participants nor the study staff performing the assessments will know which stimulation program a participant has been assigned to during the study. This approach, known as blinding, helps ensure that the study results are as objective and reliable as possible.\n\nParticipants will use the EXOPULSE Suit for one hour every other day during a 4-week home-use period. Clinical assessments will be performed before and after the treatment period to evaluate changes in mobility and other symptoms.\n\nIt is important to note that individuals may experience the stimulation differently. Some participants may clearly feel the stimulation, while others may feel it only slightly or not at all. Not feeling the stimulation does not necessarily indicate which study group a participant has been assigned to, and a treatment effect may still be possible even when the stimulation is not perceived.\n\nTo ensure meaningful study results, participants are encouraged to use the EXOPULSE Suit as instructed throughout the study period, even if they do not notice a sensation of stimulation or an immediate improvement in their symptoms.\n\nThe study uses an adaptive design, meaning that an interim analysis will be performed during the study to determine the number of participants needed to reliably evaluate the study objectives.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07897760",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "dc72464bd69e2203",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study to Describe Multiple Sclerosis Patients Treated With Tolebrutinib as Per Label in a Real-world Setting",
-      "url": "https://clinicaltrials.gov/study/NCT07898371",
-      "published_at": "2026-10-27T00:00:00+00:00",
-      "summary": "This study aims to assess the real-world treatment patterns, data from patient reported outcomes, the effectiveness profile of tolebrutinib, and health care utilization data in routine practice. The decision to initiate tolebrutinib treatment is made by the treating neurologist as part of standard of care. Consideration and option of participation in the study will only be done once the treatment decision has been made, independent of study participation. Only upon signing the informed consent form (ICF) will the patient be enrolled in the study. The patient's participation in the study will not influence the MS treatment. Total study duration of study is 5 years per country comprising an approximately 24-months of enrollment period followed by a 36-month individual observational period.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07898371",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research"
       ],
       "status": "new"
     }

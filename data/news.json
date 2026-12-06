@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:07:45.081319+00:00",
+  "updated_at": "2026-12-06T14:16:48.493356+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -940,6 +940,25 @@
       "status": "new"
     },
     {
+      "id": "a2245f3cfabc2c1d",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Evaluating the Effect of the Zeen Mobility Device on Clinical Practicality, Safety, and Impact (Via Assessments of Walking, Standing Tolerance, Balance, Endurance, Effort, and Participation in Daily Tasks) in an Outpatient Rehabilitation Setting for Individuals With Mobility Impairments.",
+      "url": "https://clinicaltrials.gov/study/NCT07923201",
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "summary": "The goal of this clinical trial is to learn whether the Zeen Mobility Device can improve mobility and function during outpatient rehabilitation for adults with mobility impairments. The study will also evaluate the safety of the device and how easy it is for participants and therapists to use during routine therapy.\n\nThe main questions it aims to answer are:\n\n* Does using the Zeen Mobility Device improve walking, standing, transfers, and daily function compared with a participant's usual mobility device?\n* Can the Zeen Mobility Device be safely incorporated into outpatient rehabilitation?\n* How satisfied are participants and therapists with using the device during therapy?\n\nResearchers will compare participants' performance using the Zeen Mobility Device with their performance using their usual mobility device, such as a walker or wheelchair. Participants will serve as their own comparison group.\n\nParticipants will:\n\n* Complete a baseline assessment before starting the study, a midpoint assessment after 4 treatment sessions, and a final assessment after 8 treatment sessions.\n* Attend 8 outpatient physical therapy sessions that include use of the Zeen Mobility Device.\n* Use the Zeen Mobility Device for at least 15 minutes during each study visit for balance, mobility, walking, transfer, or standing activities selected by their therapist.\n* Complete mobility and functional tests using both the Zeen Mobility Device and their usual mobility device at each assessment visit.\n* Provide feedback about their experience using the device while researchers monitor safety and any device-related problems.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07923201",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "rehabilitation"
+      ],
+      "status": "new"
+    },
+    {
       "id": "33603fb7ddc42b56",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1663,25 +1682,6 @@
         "research",
         "rehabilitation",
         "symptoms"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "a2245f3cfabc2c1d",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Evaluating the Effect of the Zeen Mobility Device on Clinical Practicality, Safety, and Impact (Via Assessments of Walking, Standing Tolerance, Balance, Endurance, Effort, and Participation in Daily Tasks) in an Outpatient Rehabilitation Setting for Individuals With Mobility Impairments.",
-      "url": "https://clinicaltrials.gov/study/NCT07923201",
-      "published_at": "2026-11-06T00:00:00+00:00",
-      "summary": "The goal of this clinical trial is to learn whether the Zeen Mobility Device can improve mobility and function during outpatient rehabilitation for adults with mobility impairments. The study will also evaluate the safety of the device and how easy it is for participants and therapists to use during routine therapy.\n\nThe main questions it aims to answer are:\n\n* Does using the Zeen Mobility Device improve walking, standing, transfers, and daily function compared with a participant's usual mobility device?\n* Can the Zeen Mobility Device be safely incorporated into outpatient rehabilitation?\n* How satisfied are participants and therapists with using the device during therapy?\n\nResearchers will compare participants' performance using the Zeen Mobility Device with their performance using their usual mobility device, such as a walker or wheelchair. Participants will serve as their own comparison group.\n\nParticipants will:\n\n* Complete a baseline assessment before starting the study, a midpoint assessment after 4 treatment sessions, and a final assessment after 8 treatment sessions.\n* Attend 8 outpatient physical therapy sessions that include use of the Zeen Mobility Device.\n* Use the Zeen Mobility Device for at least 15 minutes during each study visit for balance, mobility, walking, transfer, or standing activities selected by their therapist.\n* Complete mobility and functional tests using both the Zeen Mobility Device and their usual mobility device at each assessment visit.\n* Provide feedback about their experience using the device while researchers monitor safety and any device-related problems.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07923201",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "rehabilitation"
       ],
       "status": "new"
     },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:47:31.672911+00:00",
+  "updated_at": "2026-12-08T16:27:39.615541+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -448,11 +448,67 @@
       "title": "Off-label drug equally effective in MS with 6-month and 1-year dosing",
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/",
       "published_at": "Fri, 04 Dec 2026 18:45:54 +0000",
-      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/\" title=\"Off-label drug equally effective in MS with 6-month and 1-year dosing\" rel=\"nofollow\"><img width=\"800\" height=\"533\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-800x533.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"A nurse checks an intravenous treatment of a patient sitting in a chair and receiving an infusion in her left arm.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-800x533.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-380x253.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-768x512.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-1536x1024.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"167853\" /></a><p>Off-label treatment with rituximab once-yearly maintains disease control as effectively as every-six-month dosing in people with relapsing-remitting multiple sclerosis (RRMS), with most patients remaining free of flare-ups, new data from a large, late-stage clinical trial show. The findings come from RIDOSE-MS (NCT03979456), a randomized Phase 3 trial that compared the two dosing schedules in 205 [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/\">Off-label drug equally effective in MS with 6-month and 1-year dosing</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
+      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/\" title=\"Off-label drug equally effective in MS with 6-month and 1-year dosing\" rel=\"nofollow\"><img width=\"800\" height=\"533\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-800x533.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"A nurse checks an intravenous treatment of a patient sitting in a chair and receiving an infusion in her left arm.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" loading=\"lazy\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-800x533.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-380x253.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-768x512.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567-1536x1024.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2273831567.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"167853\" /></a><p>Off-label treatment with rituximab once-yearly maintains disease control as effectively as every-six-month dosing in people with relapsing-remitting multiple sclerosis (RRMS), with most patients remaining free of flare-ups, new data from a large, late-stage clinical trial show. The findings come from RIDOSE-MS (NCT03979456), a randomized Phase 3 trial that compared the two dosing schedules in 205 [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/\">Off-label drug equally effective in MS with 6-month and 1-year dosing</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
       "kind": "news",
       "score": 100,
       "topics": [
         "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "b5aeeb3da87cf329",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Home Exercises in Patients Constantly Moving in a Wheelchair.",
+      "url": "https://clinicaltrials.gov/study/NCT07978295",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "This study evaluated changes in pain, muscle stiffness, strength, body composition, and independence in daily activities over 12 months in 20 adults who use a wheelchair long term. All participants followed a home exercise program using the Active Tour Wheelchair device three times a week and received individualized dietary support. The researchers compared measurements taken before and after the program in the same participants. The study had no control group.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07978295",
+      "score": 100,
+      "topics": [
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "nutrition"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "cfa3269c1f960d58",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Effectiveness of TMS on Spasticity and Balance for Patients With MS",
+      "url": "https://clinicaltrials.gov/study/NCT07451600",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "Recently, non-invasive brain stimulation modalities such as transcranial magnetic stimulation (rTMS) and transcranial direct current stimulation have become treatment options. Among these methods, rTMS is a non-invasive brain stimulation technique that can affect descending corticospinal pathways, thereby modulating cortical excitability in the motor area where it is applied. This study will examine the effect of rTMS application on spasticity and balance in patients with multiple sclerosis. In addition, the indirect effects of the applications on gait pattern, joint range of motion, and pain will be evaluated.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07451600",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "rehabilitation",
+        "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "e910108a8c416fc8",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study to Learn About a Medicine Called PF-08154225 in Participants With Autoimmune Diseases",
+      "url": "https://clinicaltrials.gov/study/NCT07782450",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "The purpose of this study is to learn about the safety and effects of the study medication called PF-08154225 for the potential treatment of autoimmune diseases. An autoimmune disease is a condition that makes a person's immune system attack its healthy cells by mistake. This study is particularly looking at autoimmune diseases called as Systemic Lupus Erythematosus (SLE), Rheumatoid Arthritis (RA), Idiopathic Inflammatory Myositis (IIM) or Systemic Sclerosis (SSc).\n\nThis study is divided into 3 parts: Part 1a, Part 1b and Part 2. Parts 1a and 1b are seeking participants with Systemic Lupus Erythematosus (SLE) or Rheumatoid Arthritis and Part 2 with also Idiopathic Inflammatory Myositis (IIM) or Systemic Sclerosis (SSc).\n\nParticipants can take part only in one part of the study.\n\nAll participants in this study will receive PF-08154225 at the study clinic. In Part 1a participants will receive single administration of PF-08154225 after which they will be observed at the study clinic during regular visits through week 16 or longer.\n\nIn Part 1b the participants will receive multiple administration of PF-08154225 after which they will be monitored in similar a manner as in Part 1a through week 24 or longer.\n\nIn Part 2 participants will receive multiple administrations of PF-08154225. After the last injection they will be monitored for safety through week 52 or longer.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07782450",
+      "score": 100,
+      "topics": [
         "treatment",
         "regulatory",
         "research"
@@ -901,6 +957,25 @@
       "status": "new"
     },
     {
+      "id": "a0348f8f3b2bd668",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "IMPROVE: Integration of Patient-Generated Health Data for Value-Based Healthcare",
+      "url": "https://clinicaltrials.gov/study/NCT07958730",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "summary": "This study is an experimental, prospective, two-arm randomized study. The objective of this case study is to develop a Value-Based Healthcare framework for people with multiple sclerosis (MS), specifically targeting young patients (≤40 years old) with a relapsing-remitting disease course. Patient Reported Outcome Measures (PROMs) will be collected through national MS Care Unit(s) focused on neurorehabilitation treatments and used together with Patient Reported Experience Measures (PREMs) and Patient Preference Information (PPI) to determine whether a high-performing national MS Care Unit in terms of PROMs and/or PREMS and/or PPI generates an impact on direct or indirect healthcare cost. The investigators aim to collect information about the use of the selected outcomes across MS Care Unit rehabilitation facilities at the national level via a tailored web-survey that can be implemented as a service to maximise access to and increase effectiveness of multidisciplinary rehabilitation in young people with MS. This service allows the seamless accumulation of global data, in a digitized format which can be used as input for digital and statistical analyses. The investigators will engage different stakeholders (healthcare professionals, patients, caregivers, industry and academics) to adopt a framework for meaningful patient and public involvement in improving access to neurorehabilitation treatments and informing service design.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07958730",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "rehabilitation"
+      ],
+      "status": "new"
+    },
+    {
       "id": "8143ccdff063e595",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1010,6 +1085,29 @@
         "research",
         "diagnosis",
         "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "549c53c2bcc8a76c",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis: ExeRVIEM III",
+      "url": "https://clinicaltrials.gov/study/NCT07738120",
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "summary": "TITLE: Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis: ExeRVIEM III. INTRODUCTION: Multiple sclerosis (MS) is a chronic neuroimmunological and degenerative disease characterized by demyelination within the central nervous system. Its clinical course involves motor impairment, sensory disturbances, cognitive dysfunction, and a progressive decline in functional independence. MS is one of the leading causes of non-traumatic disability in young adults. This highlights the considerable impact of the disease, both in terms of healthcare burden and healthcare expenditure. Within this context, therapeutic exercise has evolved from being considered potentially harmful to being recognized as a safe and effective intervention capable of improving gait, balance, cardiorespiratory fitness, fatigue, and quality of life in people with MS. A model has been proposed for prescribing and progressing exercise at different stages of MS: passive range-of-motion exercises designed for patients with the most severe symptoms, a second stage incorporating active muscle-strengthening exercises, and finally, integrated exercise programs that incorporate strength, endurance, balance, and coordination training. Evidence from systematic reviews and meta-analyses shows that structured exercise (including high-intensity protocols when performed under supervision) is safe and can improve functional outcomes. Our ExeRVIEM III project (Physiotherapy program with High-Intensity Exercise Program and Immersive Virtual Reality in Multiple Sclerosis) represents a novel strategy to facilitate rehabilitation exercise programs using head-mounted virtual reality displays. HYPOTHESIS: The ExeRVIEM III project, based on training physical function in people with MS, is feasible and safe, and could have a potential clinical impact in the motor and cognitive domains, as well as applicability in community settings, such as patient associations. GENERAL OBJECTIVES: 1.1 To design and implement an ExeRVIEM III exercise program/protocol for people with MS. 1.2 To evaluate the safety of the high-intensity virtual reality exercise program. SPECIFIC OBJECTIVES: 2.1 To analyze the possible changes in disability, functional variables, cognitive domains and biomarkers in the short and medium term in people who attend a patient association and carry out the ExeRVIEM III exercise program for people with MS. METHODOLOGY: A randomized controlled trial, double-arm (experimental and control group) study will be conducted at a patient association (Santiago de Compostela, Spain). The intervention will consist of an 6-month supervised virtual rehabilitation program, with two weekly sessions on alternate days, in addition to the standard rehabilitation prescribed by the patient association clinical team (physiotherapy, occupational therapy, and cognitive training sessions). An inmersive virtual reality (IVR) body combat exercise videogame will be used, administered via a virtual reality headset. In accordance with clinical guidelines for IVR, sessions will be intentionally brief (10 minutes) to minimize cybersickness and excessive fatigue. Assessments will be conducted at baseline (week 0) and immediately after the intervention (week 24). Demographic and clinical data will also be collected, including sex, age, comorbidities, disease duration, MS subtype, and pharmacological treatment. Assessments will be conducted at the patient association and in the Neurology Department of the referral hospital. Feasibility, safety, strength parameters, dual-task performance and fatigue levels assessments will be performed at the patient association by physiotherapists, while the remaining assessments will be completed at the hospital by a neurologist specializing in MS. The content of the assessments will be: Patient characteristics that will include data on age, sex, years since diagnosis, MS subtype, and pharmacological treatment. Feasibility: Number of virtual sessions attended by each participant (adherence rate via registration sheet). Rate Perceived Effort using the modified Borg scale, which measures the level of perceived exertion on a scale of 0 to 10 from no effort to maximum effort. Safety: adverse events using the Simulator Sickness Questionnaire (SSQ).Strength parameters using Five times sit to stand test (FTSST) and handgrip test. Functional mobility will be assessed using Timed and Go test (TUG) and with dual task performance using TUG-cog. Level of fatigue using the Fatigue Severity Scale (FSS). Level of disability: using the Expanded Disability Status Scale (EDSS).Gait will be evaluated using the 25Foot Walk Test (25FWT). Manual dexterity will be assessed using 9-Hole Peg Test (9HPT). Cognitive domains evaluated by the Symbol Digit Modalities Test (SDMT)Axonal injury biomarker evaluated by Neurofilament light chain (sNfL) concentrations.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07738120",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research",
+        "diagnosis",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life"
       ],
       "status": "new"
     },
@@ -1775,101 +1873,6 @@
         "regulatory",
         "research",
         "symptoms"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "134283b46ff29dea",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Efficacy of Split Gait in the Treatment of Dynamic Asymmetries in Subjects With Pathologic Claudication",
-      "url": "https://clinicaltrials.gov/study/NCT04635436",
-      "published_at": "2026-11-04T00:00:00+00:00",
-      "summary": "Walking on a split-belt treadmill (each of the two belts running at a different speed) imposes an asymmetrical gait, mimicking limping that has been observed in various pathologic conditions. This walking modality has been proposed as an experimental paradigm to investigate the flexibility of the neural control of gait and as a form of therapeutic exercise for hemi-paretic patients. However, the scarcity of dynamic investigations both for segmental aspects and for the entire body system, represented by the centre of mass, challenges the validity of the available findings on split gait.\n\nCompared with overground gait in hemiplegia, split gait entails an opposite spatial and dynamic asymmetry. The faster leg mimics the paretic limb temporally, but the unimpaired limb from the spatial and dynamic point of view. These differences suggest that a partial shift in perspective may help to clarify the potential of the split gait as a rehabilitation tool.\n\nThe aim of the present study is to investigate the dynamic asymmetries of lower limbs in adults with unilateral motor impairments (e.g. hemiplegia post-stroke, Parkinson's disease, multiple sclerosis, unilateral amputation, surgical orthopedic interventions) during adaptation to gait on a split-belt treadmill. The sagittal power provided by the ankle and the total mechanical energy of the centre of mass will be thoroughly studied. The time course of phenomena both during gait when the belts are running at different speed and when the belts are set back to the same speed (i.e. the after-effect) will be investigated.\n\nA greater dynamic symmetry between the lower limbs is expected after split gait. The question whether this symmetry will occur when the pathological limb is on the faster or the lower belt will be disclosed. Some alterations of the motion of the centre of mass during split gait are also expected.",
-      "kind": "clinical_trial",
-      "external_id": "NCT04635436",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "research",
-        "rehabilitation"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "b4e6ebcda5adf5dc",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "The Role of the FCRL5 Protein in the Pathophysiology of Multiple Sclerosis and Response to Treatment",
-      "url": "https://clinicaltrials.gov/study/NCT07788573",
-      "published_at": "2026-11-04T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS) is a chronic inflammatory and neurodegenerative disease of the central nervous system (CNS) and the leading non-traumatic cause of neurological disability in young adults. Historically considered a T-cell-mediated disease, the paradigm for MS has shifted thanks to the efficacy of therapies targeting B cells. The investigators recently identified FCRL5 as a B-cell-specific biomarker that is significantly elevated in the cerebrospinal fluid (CSF) of patients with relapsing-remitting MS and is independently associated with an increased risk of developing new MRI lesions within two years of diagnosis (ref. Deltombe et al., PMID: 41004694). This project aims to further explore FCRL5 as a prognostic biomarker, study the role of FCRL5-expressing B cells in MS pathogenesis and the effects of disease-modifying therapies on these subsets.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07788573",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "research",
-        "diagnosis"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "c01c9476bd8f1c52",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Classification of Upper and Lower Limb Spasticity Patterns and Their Impact on Quality of Life in Patients With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07466823",
-      "published_at": "2026-11-03T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS) is a chronic neurological disease frequently associated with spasticity, which may lead to functional limitations and reduced quality of life. Although spasticity is common in MS, detailed descriptions of upper and lower extremity spasticity patterns are limited. A better understanding of spasticity patterns may help improve individualized rehabilitation and treatment planning.\n\nThe aim of this study is to classify upper and lower extremity spasticity patterns in patients with multiple sclerosis and to investigate their association with quality of life. Adult patients with MS and clinical spasticity will be recruited from a tertiary care outpatient clinic. Spasticity will be evaluated using the Modified Ashworth Scale, and extremity postures will be recorded to define spasticity patterns. Functional performance will be assessed using the Timed 25-Foot Walk Test and the 9-Hole Peg Test. The impact of spasticity on quality of life will be evaluated using the Patient-Reported Impact of Spasticity Measure (PRISM).\n\nThis prospective cross-sectional study is designed to provide a systematic description of spasticity patterns in patients with multiple sclerosis and to examine their relationship with functional outcomes and quality of life.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07466823",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "ce7e08015ad2d514",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Motor Learning in Health and Movement Disorders: Role of Physical Activity and Advanced Devices",
-      "url": "https://clinicaltrials.gov/study/NCT07066137",
-      "published_at": "2026-11-03T00:00:00+00:00",
-      "summary": "The goal of this clinical trial is to investigate motor responses in healthy subjects and patients with movement disorders, brain and spinal cord injury, neuromuscular diseases, or cardiovascular diseases.\n\nThis study aims to evaluate the effectiveness of traditional physical activities combined with innovative interventions such as cryotherapy, ultrasound therapy, laser therapy, transcranial magnetic stimulation (TMS), and transcranial direct current stimulation (tDCS). It will also assess the impact of proprioceptive stimuli provided by either the immersive virtual reality (CAREN), or visuo-cognitive-motor enhancement (S.V.T.A.), and music therapy.\n\nThe main questions it aims to answer are:\n\nHow do these interventions affect motor activities and their functional recovery? What are the temporal and spatial changes in activation sequences related to motor learning and maintenance? When there is a comparison group: Researchers will compare outcomes between different intervention arms (e.g., physical activity with advanced devices vs. traditional methods) to find out if the advanced interventions result in better motor control and functional recovery.\n\nParticipants will:\n\n* Undergo various rehabilitation protocols including physical activity and advanced interventions.\n* Be assessed using different tool, such as fMRI, dtMRI, and NIRS to study in vivo neuroimaging and assess changes in brain function and connectivity.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07066137",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "rehabilitation"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "ff2efcbfad41128e",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "MS-DETECT: Early Detection of Multiple Sclerosis Progression With MSCopilot® Detect",
-      "url": "https://clinicaltrials.gov/study/NCT05816122",
-      "published_at": "2026-11-03T00:00:00+00:00",
-      "summary": "The study aims to evaluate MSCopilot® Detect, a smartphone application for at-home monitoring of patients with Multiple Sclerosis (MS).\n\nThe primary objective is to enhance and standardize remote monitoring of MS patients to accurately assess disease progression caused by either Relapse Activity Worsening (RAW) or Progression Independent of Relapses (PIRA). The study also aims to assess the safety, usability, and satisfaction of the solution.\n\nA secondary objective is to determine MSCopilot® Detect's ability to provide early detection of disease changes and predict changes in Expanded Disability Status Scale (EDSS) scores in more patients.\n\nExploratory objectives include evaluating the relationship between MSCopilot® Detect composite and individual scores and other biomarkers such as MRI, soluble glial fibrillary acidic protein (sGFAP), and soluble neurofilament light chain (sNfL).\n\nPatients will be able to download the free MSCopilot® Detect app. They will participate in 1 inclusion visit and 3 follow-up visits, scheduled at 6 months, 12 months, and 18 months (an additional visit at 24 months may be scheduled if necessary). Every 3 months, patients will complete validated questionnaires regarding MS symptoms and quality of life and participate in digital tests designed to monitor MS symptom progression.\n\nThe study will include 336 MS patients and will be conducted in the United States, Canada, Germany, Italy, Spain, Denmark and France",
-      "kind": "clinical_trial",
-      "external_id": "NCT05816122",
-      "score": 100,
-      "topics": [
-        "research",
-        "diagnosis",
-        "symptoms",
-        "quality_of_life"
       ],
       "status": "new"
     }

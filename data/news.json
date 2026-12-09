@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:27:39.615541+00:00",
+  "updated_at": "2026-12-09T18:45:26.670387+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -98,6 +98,23 @@
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/10/14/briumvi-outperform-ms-therapies-indirect-comparison/",
       "published_at": "Wed, 14 Oct 2026 13:45:31 +0000",
       "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/10/14/briumvi-outperform-ms-therapies-indirect-comparison/\" title=\"Briumvi may outperform other MS therapies, indirect comparison shows\" rel=\"nofollow\"><img width=\"800\" height=\"533\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/iStock-2261943416-800x533.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"A woman holds a medication package in each hand, comparing them, while visiting a pharmacy.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" loading=\"lazy\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/iStock-2261943416-800x533.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/iStock-2261943416-380x253.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/iStock-2261943416-768x512.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/iStock-2261943416-1536x1024.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/10/iStock-2261943416.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"166429\" /></a><p>Briumvi (ublituximab-xiiy) may be more effective than Kesimpta (ofatumumab) or Ocrevus (ocrelizumab) at preventing disability progression among people with relapsing forms of multiple sclerosis (MS), according to an indirect comparison of clinical trial data. “In the absence of head-to-head clinical trials, [matching-adjusted indirect comparison] provides a valuable statistical approach to evaluating comparative treatment outcomes while [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/10/14/briumvi-outperform-ms-therapies-indirect-comparison/\">Briumvi may outperform other MS therapies, indirect comparison shows</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
+      "kind": "news",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "114f657730d58a8d",
+      "source_id": "ms-news-today",
+      "source": "Multiple Sclerosis News Today",
+      "title": "Developer discontinuing drug for relapsing MS, halting ongoing trials",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/oral-therapy-relapsing-ms-fails-meet-key-goal-phase-3-clinical-trials/",
+      "published_at": "Wed, 09 Dec 2026 13:00:56 +0000",
+      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/oral-therapy-relapsing-ms-fails-meet-key-goal-phase-3-clinical-trials/\" title=\"Developer discontinuing drug for relapsing MS, halting ongoing trials\" rel=\"nofollow\"><img width=\"800\" height=\"450\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2249278247-800x450.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"A digital warning alert, seen as a red exclamation point inside a red triangle, is displayed on laptop with document icons.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2249278247-800x450.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2249278247-380x214.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2249278247-768x432.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2249278247-1536x864.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2249278247-1200x675-cropped.jpg 1200w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2249278247.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"168035\" /></a><p>Two late-stage clinical trials, which together tested the daily med vidofludimus calcium (IMU-838) in more than 2,200 people with relapsing forms of multiple sclerosis (MS), have both failed to demonstrate that the oral treatment candidate can significantly delay relapse onset compared with a placebo, new data show. Each of the Phase 3 trials — ENSURE-1 [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/oral-therapy-relapsing-ms-fails-meet-key-goal-phase-3-clinical-trials/\">Developer discontinuing drug for relapsing MS, halting ongoing trials</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
       "kind": "news",
       "score": 100,
       "topics": [
@@ -1853,25 +1870,6 @@
         "regulatory",
         "research",
         "rehabilitation",
-        "symptoms"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "676ae43ab9f88869",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Individualised Cryoneurolysis to Treat Pain in the Context of Spasticity in the Upper and Lower Extremities",
-      "url": "https://clinicaltrials.gov/study/NCT07303582",
-      "published_at": "2026-11-05T00:00:00+00:00",
-      "summary": "Spasticity is an umbrella term for impairments of muscle tone and control in people with damage to the brain and spinal cord. It is highly prevalent and results in pain, stiffness, and contribute to difficulties in activities of daily living. Current treatment options are limited, and many people experience only partial reduction in spasticity and frequent repeated treatments are needed.\n\nCryoneurolysis is a medical technique which involves the controlled freezing of the nerves. It has been approved in the UK for the treatment of pain in the context of spasticity through the targeting of nerves which control problematic muscles. Oxford University Hospitals NHS Foundation Trust has been offering this treatment routinely since January 2024. This pilot study aims to improve the understanding of the potential effectiveness of this treatment and its potential side effects when compared with a more commonly used treatment (Botulinum Toxin).\n\nParticipants will be randomly allocated to receive usual care with Botulinum Toxin (control group) or usual care with Cryoneurolysis (intervention group). The investigators will assess pain, goal attainment, side effects, spasticity, disability and independence in daily activities, and movement of the arm and leg. Assessments will be at baseline and then 6-, 12-, 18-, and 24-weeks following treatment. Participants who are randomised to the control group will have the opportunity to receive cryoneurolysis treatment after the 12 week follow up assessment.\n\nThe results of this study will help to guide future studies to examine the effectiveness of this treatment.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07303582",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research",
         "symptoms"
       ],
       "status": "new"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:42:45.146258+00:00",
+  "updated_at": "2026-12-11T21:49:59.612076+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -477,6 +477,25 @@
       "status": "new"
     },
     {
+      "id": "73dda784042334cf",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Active and Mindful - A Mind-Body Programme for People With Multiple Sclerosis: a Feasibility Study Protocol",
+      "url": "https://clinicaltrials.gov/study/NCT07654699",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "summary": "The purpose of this exploratory study is to evaluate the feasibility and acceptability of the \"Active and Mindful\" home-based mind-body exercise program for individuals diagnosed with Multiple Sclerosis (MS) in Portugal and Spain.\n\nMultiple Sclerosis often leads to physical and psychological challenges that impact health-related quality of life. Mind-body exercise programs combined with remote supervision present an accessible, flexible alternative to traditional center-based rehabilitation. This study assesses the practicality of implementing a 9-month online intervention delivered via video-conferencing, focusing on recruitment rates, retention, participant attendance, and overall satisfaction. Secondarily, the study explores pre-to-post changes in clinical and psychological indicators such as perceived physical exertion and health-related quality of life.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07654699",
+      "score": 100,
+      "topics": [
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
       "id": "0988046bebf2fcf4",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -514,6 +533,28 @@
       "status": "new"
     },
     {
+      "id": "103b5768a2449dfd",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "The Impact of Rhythm and Music on Gait Rehabilitation in Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07983703",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "summary": "Background and rationale Multiple sclerosis (MS) affects approximately 120,000 people in France and is a leading cause of non-traumatic disability in young adults. Gait disturbances are frequent and disabling, occurring from early disease stages. Despite pharmacological treatments and conventional rehabilitation, many patients experience persistent gait and coordination impairments.\n\nAuditory cueing is a non-invasive technique that synchronizes movements with external auditory signals. Benefits on gait speed, regularity and stability have been demonstrated in Parkinson's disease, stroke and ageing. Preliminary findings in MS are promising, but evidence remains limited by small samples and heterogeneous protocols.\n\nThe BeatSclerosis study aims to evaluate the effects of an adaptive auditory cueing device (BeatMove) on gait performance in patients with MS, taking into account clinical heterogeneity and individual rhythmic abilities. The study also aims to identify therapeutic benefits and predictive factors of treatment response to support personalised rehabilitation strategies.\n\nStudy hypothesis The primary hypothesis is that a six-week program of adaptive auditory cueing using BeatMove improves walking performance in patients with MS, as measured by the distance covered during the 2-Minute Walk Test. Secondary hypotheses are that auditory cueing improves sensorimotor synchronization and rhythmic abilities, and that clinical, motor and rhythmic characteristics influence individual responses to the intervention.\n\nStudy design BeatSclerosis is an open-label, randomized, parallel-group, waiting-list controlled interventional study. Forty patients with MS will be randomized following baseline assessment to either an immediate intervention group (Group A, n=20) or a waiting-list control group (Group B, n=20). An additional group of 20 healthy volunteers will undergo a single assessment visit.\n\nIntervention The intervention consists of a six-week home-based auditory cueing program. Participants perform five 20-minute walking sessions per week (30 sessions), with sessions divisible into shorter periods according to individual preferences and tolerance.\n\nThe BeatMove system includes a smartphone with a dedicated application, headphones and two inertial sensors worn at the ankles. The sensors continuously detect walking rhythm, allowing the system to automatically adapt the tempo of the music in real time. This provides personalized and progressive auditory stimulation, encouraging synchronization of walking steps with the musical rhythm.\n\nGroup A receives the intervention immediately after baseline assessment. Group B follows a six-week waiting period before receiving the same intervention.\n\nStudy assessments Patients undergo four to five assessment visits, depending on group allocation: inclusion and device familiarization (V0), pre-intervention assessment (V1), post-waiting-period assessment for Group B only (V1bis), immediate post-intervention assessment (V2), and follow-up assessment one month after intervention completion (V3).\n\nEach assessment includes:\n\n* Instrumented gait assessments using nine Mobility Lab inertial sensors during the 2-Minute Walk Test (2MWT), the 25-Foot Walk Test (25FWT) and walking with BeatMove.\n* Assessment of perceptual and sensorimotor rhythmic abilities using the Battery for the Assessment of Auditory Sensorimotor and Timing Abilities (BAASTA), administered on a tablet.\n* Clinical questionnaires assessing motivation, physical activity, health status, the impact of fatigue on daily functioning, health-related quality of life, and the perceived impact of MS on walking ability and activities of daily living.\n\nTwenty healthy volunteers will undergo a single visit involving the same assessments.\n\nStudy objectives and outcome measures The primary objective is to evaluate the effectiveness of adaptive auditory cueing on gait performance in patients with MS.\n\nThe primary outcome measure is the change in walking distance (meters) between pre-intervention and post-intervention assessments, measured using the 2MWT.\n\nSecondary objectives are to evaluate changes in sensorimotor synchronization and rhythmic abilities, investigate the influence of clinical characteristics on treatment response, and identify clinical, motor and rhythmic markers associated with responsiveness to auditory cueing.\n\nSecondary outcome measures include:\n\n* Walking performance measured by the time required to complete the 25FWT (seconds).\n* Spatiotemporal gait parameters, including step length (cm), cadence (steps/min), double support time (% of gait cycle) and gait variability.\n* Rhythmic abilities assessed using BAASTA.\n* Questionnaire-based measures of motivation, physical activity, fatigue, quality of life and perceived functional impact of MS.\n\nStudy population The study includes 40 adults with MS, gait impairment and no requirement for walking aids. Cerebellar, pyramidal, sensory and cognitive impairments will be characterized",
+      "kind": "clinical_trial",
+      "external_id": "NCT07983703",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
       "id": "ff71719a75cba9ba",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -529,6 +570,26 @@
         "treatment",
         "regulatory",
         "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "72967b8f1b5eaa3d",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Solriamfetol for the Treatment of Multiple Sclerosis Fatigue",
+      "url": "https://clinicaltrials.gov/study/NCT06170970",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "summary": "Fatigue is a prevalent and disabling symptom in Multiple Sclerosis (MS), affecting up to 90% of patients. Current treatments, including off-label prescriptions of wake-promoting agents, have shown limited effectiveness. Previous research indicates that these agents may be beneficial specifically for MS patients with concomitant excessive daytime sleepiness. This study uses a randomized, double-blind, placebo-controlled crossover design. Participants will undergo a 10-day lead-in with he medication/placebo, followed by two four-week treatment periods separated by a one-week washout. Outcomes will be measured primarily using the Modified Fatigue Impact Scale (MFIS), with additional exploratory measures collected via a smartphone app that assesses fatigue through keystroke dynamics. This novel approach to fatigue measurement aims to capture real-time variations and provide more granular data than traditional self-report questionnaires.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06170970",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research",
+        "symptoms"
       ],
       "status": "new"
     },
@@ -589,6 +650,24 @@
       "status": "new"
     },
     {
+      "id": "31d5a62440a45ae6",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A NIS Evaluating Various Injectable and Oral Treatments in Patients With Relapsing Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT05344469",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "This is an observational, non-interventional, multicenter, open-label study in patients being treated with any approved injectable or selected oral DMT for RMS in Germany.\n\nProspective, primary data will be collected via questionnaires and an electronic case report form (eCRF) over a period of up to four years. Additionally, medical history of participants will be collected including disease duration, laboratory values, EDSS, MRI parameters and relapses.",
+      "kind": "clinical_trial",
+      "external_id": "NCT05344469",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
       "id": "ab5fd379e35fe9e9",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -603,6 +682,24 @@
         "clinical_trial",
         "research",
         "diagnosis"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "c2dedadf4f9c5881",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study to Evaluate Ocrelizumab Treatment in Participants With Progressive Multiple Sclerosis (PMS); Spinal Cord Magnetic Resonance Imaging (MRI) Country-specific Sub Study in Participants With PMS Treated in MN39159; Italy-specific Sub Study Measuring Disability in PMS Using an Engineered Glove",
+      "url": "https://clinicaltrials.gov/study/NCT03523858",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "summary": "This study is a prospective, multicenter, open-label, single-arm effectiveness and safety study in participants with progressive multiple sclerosis (PMS). The U.S.A and Canada-specific sub study will evaluate the effect ocrelizumab on lesion activity by adding cervical spinal cord MRIs at the time of participants' brain MRIs in the main study. The Italy-specific sub study will evaluate the ability of the GAS system (a system consisting of two sensor-engineered gloves to quantitatively measure the finger opposition movement in uni- and bi-manual conditions) to detect changes over time in upper limb function, in a subgroup of PMS participants enrolled in the main study.",
+      "kind": "clinical_trial",
+      "external_id": "NCT03523858",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research"
       ],
       "status": "new"
     },
@@ -1414,24 +1511,6 @@
       "status": "new"
     },
     {
-      "id": "31d5a62440a45ae6",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A NIS Evaluating Various Injectable and Oral Treatments in Patients With Relapsing Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT05344469",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "summary": "This is an observational, non-interventional, multicenter, open-label study in patients being treated with any approved injectable or selected oral DMT for RMS in Germany.\n\nProspective, primary data will be collected via questionnaires and an electronic case report form (eCRF) over a period of up to four years. Additionally, medical history of participants will be collected including disease duration, laboratory values, EDSS, MRI parameters and relapses.",
-      "kind": "clinical_trial",
-      "external_id": "NCT05344469",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
       "id": "00e0909058f44671",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1793,83 +1872,6 @@
         "regulatory",
         "research",
         "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "a9e314e181912b99",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Pharmacokinetics (PK), Pharmacodynamics (PD), Safety and Tolerability Study of Fenebrutinib in Children and Adolescents With Relapsing Multiple Sclerosis (RMS)",
-      "url": "https://clinicaltrials.gov/study/NCT07161258",
-      "published_at": "2026-11-09T00:00:00+00:00",
-      "summary": "This open label, single arm study will evaluate the PK and PD effects of fenebrutinib in children and adolescents with RMS aged between 10 and \\< 18 years.\n\nThis study consists of a Dose Exploration Period and an Optional Extension Period. Eligible participants may choose to continue treatment with fenebrutinib in the optional extension period after completing the dose exploration period.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07161258",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "e7b16b4d206b7955",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Efficacy and Safety Study of Frexalimab (SAR441344) in Adults With Nonrelapsing Secondary Progressive Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT06141486",
-      "published_at": "2026-11-09T00:00:00+00:00",
-      "summary": "The purpose of this randomized, double-blind, placebo-controlled, parallel group study is to determine the efficacy of frexalimab in delaying the disability progression and the safety up to 36 months double-blind administration of study intervention compared to placebo in male and female participants with nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with nrSPMS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria. Study details include:\n\n* This event-driven study will end when the target number of 6-month cCDP events is achieved, and the study is expected to last 43 months from randomization of the first participant to the common study end.\n* The number of scheduled visits will be up to 25 (including 3 follow-up visits) with a visit frequency of every month for the first 6 months and then every 3 months.\n* If the prespecified number of events for 6-month cCDP is not reached by V21/W180, scheduled visits will continue every 3 months.",
-      "kind": "clinical_trial",
-      "external_id": "NCT06141486",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "fb3a0413040c1bce",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Tele-rehabilitation Program in People With Multiple Sclerosis and Mild Disability",
-      "url": "https://clinicaltrials.gov/study/NCT07924410",
-      "published_at": "2026-11-09T00:00:00+00:00",
-      "summary": "MS-FatigueCARE is a prospective, multicenter study aimed at investigating the mechanisms underlying fatigue in people with multiple sclerosis (MS) and mild disability, and at evaluating the efficacy of a personalized home-based telerehabilitation program. Fatigue is one of the most debilitating symptoms of MS and can significantly impact daily activities and quality of life, even in individuals with low levels of neurological disability. Current assessment relies primarily on patient-reported measures, highlighting the need for objective and sensitive fatigue biomarkers.\n\nThe study comprises two complementary phases. Phase 1 is a cross-sectional observational study comparing people with relapsing-remitting MS and mild disability (EDSS score 0-3.5) with healthy controls. The objective is to investigate the relationship between perceived fatigue and objective physiological and motor parameters, focusing specifically on oxygen consumption (VO₂), the metabolic cost of walking (CW), postural control, and gait-related parameters. In participants with MS, the potential association between fatigue and Epstein-Barr virus (EBV) serological status or reactivation will also be examined.\n\nPhase 2 is a single-blind, randomized controlled crossover study involving MS participants who completed Phase 1. Participants will be randomly assigned to either a six-week multidomain telerehabilitation program-based on non-immersive virtual reality and \"serious games\"-or a self-managed therapeutic education program. The telerehabilitation intervention integrates motor, cognitive, and cardiorespiratory exercises to be performed at home four times a week for 60 minutes, with remote monitoring by rehabilitation professionals. After a six-week washout period, participants will switch to the alternative intervention. The primary outcome is the energy cost of walking, measured during the 6-Minute Walking Test. Secondary outcomes include subjective fatigue, cognitive and psychological functioning, walking and balance performance, quality of life, usability, and treatment adherence, as well as instrumental measures of VO₂/VCO₂, postural control, and lower-limb kinematics.\n\nOverall, MS-FatigueCARE aims to identify objective markers of fatigue and determine whether a personalized, multi-domain telerehabilitation approach can reduce fatigue and improve functional outcomes and quality of life for people with MS, while fostering accessible and continuous rehabilitative care.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07924410",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research",
-        "diagnosis",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "febd6a8bcbeb5df7",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Metformin as an add-on or Monotherapy in Treatment of Aging People With Multiple Sclerosis (MS)",
-      "url": "https://clinicaltrials.gov/study/NCT06463743",
-      "published_at": "2026-11-06T00:00:00+00:00",
-      "summary": "The goal of the study is to learn about treating older people with multiple sclerosis (MS) with metformin. Metformin may be used as a single therapy or as an add-on therapy. The investigators want to learn:\n\n* The safety and tolerability of metformin extended release (1500 mg/day) as a single therapy or as an add-on therapy in older people with MS compared to placebo\n* How well metformin protects the nervous system against injury compared with placebo measured by brain MRI over a 9 month treatment period\n* The effect of metformin to protect brain tissue from age and MS related injury when compared to the placebo group over a 9 month treatment period",
-      "kind": "clinical_trial",
-      "external_id": "NCT06463743",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
       ],
       "status": "new"
     }

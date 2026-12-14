@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:49:00.740175+00:00",
+  "updated_at": "2026-12-14T22:12:51.828464+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -407,6 +407,23 @@
       "status": "new"
     },
     {
+      "id": "9a3c1ccc1fca9887",
+      "source_id": "ms-news-today",
+      "source": "Multiple Sclerosis News Today",
+      "title": "Roche gains experimental MS myelin repair treatment in Progentos deal",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/14/roche-gains-experimental-ms-treatment-progentos-deal/",
+      "published_at": "Mon, 14 Dec 2026 15:45:30 +0000",
+      "summary": "<a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/14/roche-gains-experimental-ms-treatment-progentos-deal/\" title=\"Roche gains experimental MS myelin repair treatment in Progentos deal\" rel=\"nofollow\"><img width=\"800\" height=\"450\" src=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/agreement-800x450.jpg\" class=\"webfeedsFeaturedVisual wp-post-image\" alt=\"Two people holding pens prepare to sign a legal agreement.\" style=\"display: block; margin: auto; margin-bottom: 15px;max-width: 100%;\" link_thumbnail=\"1\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/agreement-800x450.jpg 800w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/agreement-380x214.jpg 380w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/agreement-768x432.jpg 768w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/agreement-1536x864.jpg 1536w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/agreement-1200x675-cropped.jpg 1200w, https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/agreement.jpg 1800w\" sizes=\"(max-width: 800px) 100vw, 800px\" data-wp-pid=\"168096\" /></a><p>Roche will take over the development of PRO-1562, an experimental oral treatment designed to repair damaged myelin in people with multiple sclerosis (MS), after acquiring its former developer, Progentos Therapeutics. PRO-1562 has shown potential to promote myelin repair in preclinical models and recently entered a Phase 1/2a clinical trial (NCT07826689). The first participant has been [&#8230;]</p> <p>The post <a href=\"https://multiplesclerosisnewstoday.com/news-posts/2026/12/14/roche-gains-experimental-ms-treatment-progentos-deal/\">Roche gains experimental MS myelin repair treatment in Progentos deal</a> appeared first on <a href=\"https://multiplesclerosisnewstoday.com\">Multiple Sclerosis News Today</a>.</p>",
+      "kind": "news",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
       "id": "0d1084908ae8e9b4",
       "source_id": "ms-news-today",
       "source": "Multiple Sclerosis News Today",
@@ -477,6 +494,25 @@
       "status": "new"
     },
     {
+      "id": "e9a35d3c385165d4",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Effects of Dynamic Neuromuscular Stabilization and Proprioceptive Neuromuscular Facilitation Exercises in Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07991490",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "summary": "The goal of this clinical trial is to investigate the effects of Dynamic Neuromuscular Stabilization (DNS) and Proprioceptive Neuromuscular Facilitation (PNF) exercises on neurofilament light chain (NfL) levels, trunk stability, and balance in people with multiple sclerosis (MS).\n\nThe main questions it aims to answer are:\n\n* Do DNS and PNF exercises affect blood NfL levels in people with multiple sclerosis?\n* Do DNS and PNF exercises improve core stability and balance? Researchers will compare the DNS exercise group and the PNF exercise group with the control group to evaluate the effects of these exercise approaches on NfL levels, core stability, and balance.\n\nParticipants will:\n\n* Be assigned to one of three groups: DNS, PNF, or control.\n* Participate in the assigned intervention three days per week for six weeks.\n* Complete all assessments before and after the intervention, including serum NfL measurements, core stability tests, dynamic and static balance assessments, the Katz Index of Independence in Activities of Daily Living, and the Multiple Sclerosis Quality of Life-54 (MSQoL-54).",
+      "kind": "clinical_trial",
+      "external_id": "NCT07991490",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "research",
+        "rehabilitation",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
       "id": "73dda784042334cf",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -492,6 +528,25 @@
         "rehabilitation",
         "symptoms",
         "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "89d27c72508b9047",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Magnetic Resonance Imaging (MRI) to Evaluate Activity of Multiple Sclerosis (MS)",
+      "url": "https://clinicaltrials.gov/study/NCT00001248",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "summary": "Studies performed under 89-N-0045 are designed to examine the natural history of multiple sclerosis (MS) using MRI and immunological measures. In addition to studying the natural history of untreated patients, the natural history of patients receiving approved disease-modifying therapies of MS will be examined. In both cohorts of patients levels of disease activity on MRI will be compared with immunological characteristics in order to help identify disease mechanism. Patients with either definite MS (based either on clinical or combined clinical and MRI criteria) or with an initial presentation of neurological dysfunction consistent with MS will be studied longitudinally by MRI. Disease activity on MRI will be assessed using several MRI measures of disease activity including the number of contrast enhancing lesions, the overall burden of disease, brain atrophy and measures to assess axonal damage. Patients will be assessed clinically and correlations between immunological and genetic factors and disease activity as seen clinically or by MRI will be studied.\n\nA second cohort of patients starting the use of approved therapy will also be examined. Patients referred to NIH prior to beginning approved therapy will be assessed with a series of three monthly MRIs to determine the level of pretreatment disease activity. After beginning approved therapy under the direction of their private physician, patients will be followed similarly to the natural history cohort. Immunological and genetic findings will be accessed before and during therapy in order to help establish the mechanisms of action of the therapies and to identify mechanisms accounting for either a response or lack of response to therapy. Part of the collected samples willl be cryopreserved to provide respository for further studies focusing on detection of biomarkers indicative of disease state, disease stage or repsonse to therapies.\n\nAdditionally, a cohort of normal volunteers will be studied. The studies in the normal volunteers will be used to establish the most appropriate imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging sequences for studying normal white matter in MS patients using magnetization transfer (MT) imaging and to provide normative immunological measures.\n\n...",
+      "kind": "clinical_trial",
+      "external_id": "NCT00001248",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research",
+        "diagnosis"
       ],
       "status": "new"
     },
@@ -1815,62 +1870,6 @@
         "research",
         "rehabilitation",
         "symptoms",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "f08822637b778c78",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Targeting Agonists of Glucagon-like Peptide-1 Receptor for Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07497399",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "summary": "The goal of this clinical trial is to evaluate if the study drug will reduce brain and retinal atrophy by reducing inflammation and subsequently slowing neurodegeneration in people with Multiple Sclerosis. The main outcome for the trial is change in normalized brain parenchymal volume (nBPV), measured by magnetic resonance imaging (MRI).\n\nResearchers will compare outcomes from participants randomized to the study drug, versus participants randomized to placebo, to see if there are signs of slowed neurodegeneration (i.e., reduction in brain and retinal atrophy).",
-      "kind": "clinical_trial",
-      "external_id": "NCT07497399",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "28997da8c529a723",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study to Evaluate the Efficacy, Safety and Pharmacokinetics (PK) of a Higher Dose of Ocrelizumab in Adults With Relapsing Multiple Sclerosis (RMS)",
-      "url": "https://clinicaltrials.gov/study/NCT04544436",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "summary": "This is a randomized, double-blind, controlled, parallel group, multicenter study to evaluate efficacy, safety and PK of a higher dose of ocrelizumab per intravenous (IV) infusion every 24 weeks (Q24W) in participants with RMS, in comparison to the approved 600 milligrams (mg) dose of ocrelizumab.",
-      "kind": "clinical_trial",
-      "external_id": "NCT04544436",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "22b9de922d432231",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Influence of Therapeutic Failure on the Psychosocial Experience in Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07372599",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS), an inflammatory, neurodegenerative disease of the central nervous system, affects around 120,000 patients in France and is the leading cause of non-traumatic disability in young adults. It affects patients' health-related quality of life (QoL) and has a significant economic impact on patients and society as a whole. Early initiation of disease-modifying therapy (DMT) is recommended in relapsing-remitting MS (RRMS). Nevertheless, according to a recent French cohort, 30% of patients initially treated with a first-line FT will switch to a highly effective compound within 5 years due to its ineffectiveness. Therapeutic failure (Th-F) is therefore a frequent occurrence, but its psychological, social and economic consequences are poorly understood. These elements are generally the subject of measurements reported by patients, and several studies have highlighted the importance of taking them into account in the management of these patients.\n\nHere, the investigators will study two categories of these measures in a Th-F situation. On the one hand, patient-reported outcome measurements (PROMs) will be examined. Patients' psychological distress and their QoL are two important examples of psychosocial impacts in patients with MS, compared to the general population. The impact on activity levels is also well known, but the specific effect of Th-F has not yet been studied. On the other hand, patients' experiences of their care pathway and their opinion on the quality of care (patient-reported experience measurement \\[PREM\\]) will also be studied. Some PREMs refer to care coordination, satisfaction with the relationship with carers or doctors' empathy levels. To date, data on the experience of MS patients regarding their care pathway remains limited and non-existent during Th-F.\n\nFinally, the influence of socioeconomic status (SES) on PROMs and PREMs is worth considering. In the general population, patients' experience of care can be influenced by their socioeconomic status. Compared with research on other diseases (notably cardiovascular diseases and cancers), there is relatively little work on the association between socioeconomic status and MS and none has focused on the topic of Th-F.\n\nThe investigators therefore hypothesise that a quality of care perceived favourably by MS patients may moderate the negative impact of Th-F on their QoL, anxiety/depression and activity levels (as recently described in oncology), and a more recent measure of abilities assessing well-being defined in a broad sense, as a function of their SES.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07372599",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research",
         "quality_of_life"
       ],
       "status": "new"

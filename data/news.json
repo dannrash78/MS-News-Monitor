@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:31:30.056379+00:00",
+  "updated_at": "2026-12-18T11:04:02.588801+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -661,6 +661,24 @@
       "topics": [
         "treatment",
         "regulatory",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "5a904aa9b7064bfa",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study of Orelabrutinib in Patients With Secondary Progressive Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07299019",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with non-active Secondary Progress MS. Patients will be treated for approximately 24 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 990 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07299019",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
         "research"
       ],
       "status": "new"
@@ -1371,24 +1389,6 @@
       "status": "new"
     },
     {
-      "id": "5a904aa9b7064bfa",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study of Orelabrutinib in Patients With Secondary Progressive Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07299019",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with non-active Secondary Progress MS. Patients will be treated for approximately 24 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 990 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07299019",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
       "id": "8a5b4ae49b23cbad",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1660,6 +1660,28 @@
       "status": "new"
     },
     {
+      "id": "21d246f6aa68d659",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Effect of a Mobile Health App on Pain and Quality of Life in Patients With Neuropathic Pain in Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT06982742",
+      "published_at": "2026-11-20T00:00:00+00:00",
+      "summary": "Multiple sclerosis (MS) is a chronic autoimmune disease affecting the central nervous system, leading to inflammation, neurodegeneration, and a range of physical and invisible symptoms. Among these, neuropathic pain significantly impairs quality of life but is often overlooked. Neuropathic pain in MS is associated with increased central sensitivity, neuroinflammation, and lifestyle factors such as unhealthy diet, physical inactivity, poor sleep, stress, and smoking. While pharmacological treatments are commonly used, they often provide limited long-term relief and may carry risks such as dependence and side effects.\n\nGrowing evidence highlights the importance of non-pharmacological, self-management interventions that promote lifestyle changes. Digital health technologies, particularly mobile health (mHealth) applications, have emerged as accessible tools to support self-management, allowing individuals to take an active role in managing their symptoms and improving their well-being. However, existing mHealth applications often lack scientifically validated content, do not specifically address neuropathic pain, and have limited user-centered design features.\n\nThis study aims to develop a self-management-based mHealth application tailored for patients with MS experiencing neuropathic pain. Grounded in Bandura's Social Cognitive Theory, the application will provide educational content, symptom tracking, goal-setting tools, and behavior change strategies covering topics such as nutrition, physical activity, sleep hygiene, stress management, and smoking cessation. The application seeks to improve self-efficacy, reduce pain intensity, and enhance quality of life.\n\nThe study will be conducted as a randomized controlled trial. Participants will be randomly assigned to an intervention group (using the mHealth application for eight weeks) or a control group (receiving standard care). Primary outcomes include changes in pain intensity and quality of life. The study hypothesizes that using the mobile application will reduce pain intensity and improve quality of life compared to standard care.\n\nAdditionally, the study sets measurable success criteria for the development and evaluation of the application, including expert and user evaluations of content quality, usability, and user satisfaction. The findings aim to contribute to the literature on integrative pain management and demonstrate the",
+      "kind": "clinical_trial",
+      "external_id": "NCT06982742",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life",
+        "nutrition"
+      ],
+      "status": "new"
+    },
+    {
       "id": "fe045e96df061179",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1850,26 +1872,6 @@
         "symptoms",
         "quality_of_life",
         "nutrition"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "08e9424b8c31a6fb",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Eccentric vs. Concentric Ankle Training in Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07937345",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "summary": "Multiple sclerosis is a chronic neurological disease that can cause muscle weakness, impaired walking, and difficulty controlling ankle movement. Foot drop is a common gait impairment in people with multiple sclerosis and occurs when weakness of the ankle dorsiflexor muscles limits the ability to lift the foot during walking.\n\nThis randomized controlled clinical trial aims to compare the effects of eccentric and concentric ankle dorsiflexor resistance training on ankle muscle strength and dynamic plantar pressure parameters during walking in adults with relapsing-remitting multiple sclerosis and foot drop.\n\nA total of 54 participants are planned for enrollment. Eligible participants will be randomly allocated to two parallel groups, with 27 participants assigned to each group. The first group will perform eccentric ankle dorsiflexor training, while the second group will perform concentric ankle dorsiflexor training. Both groups will also receive the same standardized conventional physical therapy program.\n\nThe intervention will consist of three treatment sessions per week for six weeks, with each session lasting approximately 45 minutes. Ankle dorsiflexor resistance training will be performed using graded elastic resistance bands.\n\nThe primary outcome measures will be concentric and eccentric ankle dorsiflexor peak torque, assessed using a HUMAC NORM isokinetic dynamometer. Secondary outcome measures will include total plantar force, maximum plantar pressure, plantar contact surface area, and plantar contact time during walking, assessed using the DIERS pedoscan plantar pressure measurement system.\n\nMeasurements will be obtained before and after the six-week intervention period. The study will determine whether eccentric and concentric ankle dorsiflexor training produce different effects on muscle strength and dynamic plantar loading in individuals with multiple sclerosis and foot drop.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07937345",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "rehabilitation",
-        "symptoms"
       ],
       "status": "new"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:04:02.588801+00:00",
+  "updated_at": "2026-12-19T10:34:00.193191+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -511,6 +511,43 @@
       "status": "new"
     },
     {
+      "id": "a18721d52db3cf50",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified Regimen of Ublituximab",
+      "url": "https://clinicaltrials.gov/study/NCT05877963",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "The primary purpose of this phase 3b study is to assess the efficacy of a modified regimen of ublituximab in participants with relapsing multiple sclerosis (RMS) as measured by T1 Gadolinium (Gd)-enhancing lesions in Part A; PK in Part B along with efficacy of ublituximab as measured by T1 Gd-enhancing lesions in participants who had a suboptimal experience on prior anti-CD20 therapy in Part C. The study consists of 3 parts: Part A is single-armed and open-label, Part B is randomized, double-blind, placebo-controlled, and Part C is single-armed and open-label.",
+      "kind": "clinical_trial",
+      "external_id": "NCT05877963",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "9e38cddfa22e09db",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS)",
+      "url": "https://clinicaltrials.gov/study/NCT04458051",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "The primary objective of the study was to determine the efficacy of SAR442168 compared to placebo in delaying disability progression in primary progressive multiple sclerosis (PPMS).\n\nThe secondary objectives of the study were to evaluate the efficacy of SAR442168 compared to placebo on clinical endpoints, magnetic resonance imaging (MRI) lesions, cognitive performance, physical function, and quality of life, to evaluate safety and tolerability of SAR442168, to evaluate population pharmacokinetics (PK) of SAR442168 in PPMS and its relationship to efficacy and safety and to evaluate pharmacodynamics of SAR442168.",
+      "kind": "clinical_trial",
+      "external_id": "NCT04458051",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "research",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
       "id": "00329db2923c3633",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -584,6 +621,44 @@
         "treatment",
         "regulatory",
         "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "4e00be5da92c7c33",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Whole-Body Vibration as Adjunct Therapy in Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07998042",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary": "This study examined whether adding whole-body vibration to usual care improved walking endurance, leg strength, balance and fatigue in adults with multiple sclerosis. Participants were randomly assigned to continue usual care alone or to receive supervised vibration sessions alongside usual care twice a week for four weeks. Assessments took place before treatment and at the end of week 4.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07998042",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "rehabilitation",
+        "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "dca82a131a0f9fe1",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Effects of a Combined Supplementation of Conjugated Linoleic Acid (CLA) and Probiotics (Vivomixx®) as add-on to a First-line Immunotherapy in Relapsing-remitting Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT05920018",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary": "The goal of this randomized, double-blind, placebo-controlled multicenter study is to investigate whether the combination of food supplementation with Tonalin® and specific probiotics is a safe and effective add-on to first-line disease modifying treatment (DMT, interferon-beta derivatives as well as glatirameracetate and other glatirameroids) in relapsing remitting MS (RRMS).\n\n100 patients will be randomly assigned in a 1:1 ratio to receive either both food supplements for 48 weeks or to receive placebo in addition to their established first-line disease modifying treatment (DMT). The two randomized groups will be compared concerning the change in volume of T2-weighted hyperintense lesions from baseline to 48 weeks.",
+      "kind": "clinical_trial",
+      "external_id": "NCT05920018",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "nutrition"
       ],
       "status": "new"
     },
@@ -1467,25 +1542,6 @@
       "status": "new"
     },
     {
-      "id": "a18721d52db3cf50",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Study to Evaluate Safety, Efficacy and Pharmacokinetics (PK) of a Modified Regimen of Ublituximab",
-      "url": "https://clinicaltrials.gov/study/NCT05877963",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "summary": "The primary purpose of this phase 3b study is to assess the efficacy of a modified regimen of ublituximab in participants with relapsing multiple sclerosis (RMS) as measured by T1 Gadolinium (Gd)-enhancing lesions in Part A; PK in Part B along with efficacy of ublituximab as measured by T1 Gd-enhancing lesions in participants who had a suboptimal experience on prior anti-CD20 therapy in Part C. The study consists of 3 parts: Part A is single-armed and open-label, Part B is randomized, double-blind, placebo-controlled, and Part C is single-armed and open-label.",
-      "kind": "clinical_trial",
-      "external_id": "NCT05877963",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
       "id": "606dc37ab403c995",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1814,64 +1870,6 @@
         "treatment",
         "regulatory",
         "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "330b977992beb62c",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Study of KITE-363 in Participants With Autoimmune Neurologic Diseases That Did Not Respond to Usual Treatment",
-      "url": "https://clinicaltrials.gov/study/NCT07304154",
-      "published_at": "2026-11-17T00:00:00+00:00",
-      "summary": "This study will have two Phases: Phase 1a and Phase 1b. The goals of this clinical study are to learn more about the study drug KITE-363, by evaluating its safety, tolerability and efficacy in participants with relapsed/refractory autoimmune neurologic diseases.\n\nThe primary objectives of this study are:\n\n* To evaluate the safety and tolerability of KITE-363 in participants with autoimmune neurologic diseases\n* To determine the recommended dose for Phase 1b\n* To evaluate the safety and preliminary efficacy of KITE-363 in participants with autoimmune neurologic diseases",
-      "kind": "clinical_trial",
-      "external_id": "NCT07304154",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "51bf1c935c1fdf46",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Correlation Between Physical Activity and Pulmonary Endurance in MS Patients",
-      "url": "https://clinicaltrials.gov/study/NCT07943247",
-      "published_at": "2026-11-17T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS) is a chronic neurological disease that can affect movement, muscle strength, physical activity, and breathing. Individuals with MS may experience reduced physical activity and changes in pulmonary function, even during the early stages of the disease. However, the relationship between physical activity levels and pulmonary function in individuals with MS remains insufficiently understood. This observational study aims to investigate whether physical activity levels are associated with pulmonary function in adults with multiple sclerosis. A total of 94 participants with a confirmed diagnosis of MS are expected to be recruited. Physical activity will be assessed using the Arabic version of the International Physical Activity Questionnaire-Short Form (IPAQ-SF), while pulmonary function will be evaluated using spirometry. The study will examine whether individuals with different levels of physical activity also demonstrate differences in pulmonary function. The findings may help improve understanding of physical and respiratory health in individuals with MS and inform future rehabilitation assessment and management strategies.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07943247",
-      "score": 100,
-      "topics": [
-        "regulatory",
-        "research",
-        "diagnosis",
-        "rehabilitation"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "00e0909058f44671",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Healthy Eating and Active Living for People Living With Multiple Sclerosis (HEAL MS): A Lifestyle Program for People With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07589062",
-      "published_at": "2026-11-16T00:00:00+00:00",
-      "summary": "The goal of this clinical trial is to learn whether a structured lifestyle program can improve health and wellbeing in people living with multiple sclerosis (MS). The program focuses on four areas: nutrition, physical activity, sleep, and stress management. The study will also examine how lifestyle changes affect biological markers related to inflammation, metabolism, and immune function.\n\nThe main questions the study aims to answer are:\n\nCan a 12-week lifestyle program improve fatigue, physical function, sleep, and quality of life in people with MS? Do lifestyle changes influence biological markers related to inflammation, metabolism, and mitochondrial function?\n\nParticipants will first complete a 12-week observation period to measure their usual lifestyle and health. After this, they will take part in the 12-week HEAL MS lifestyle program.\n\nParticipants will:\n\nAttend four assessment visits at Yas Clinic (baseline, before the intervention, after the intervention, and three months later) Participate in two supervised online exercise sessions per week during the 12-week program Follow a structured nutrition plan, with meals provided during the first two weeks Use a mobile application to log daily habits related to exercise, nutrition, sleep, and stress Complete questionnaires and physical tests and provide blood, saliva, and stool samples during assessment visits\n\nResearchers will analyze these data to understand whether lifestyle interventions can support symptom management and overall health in people living with MS.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07589062",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life",
-        "nutrition"
       ],
       "status": "new"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:48:29.955941+00:00",
+  "updated_at": "2026-12-22T12:30:03.929924+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -511,6 +511,61 @@
       "status": "new"
     },
     {
+      "id": "88a35367c7740b65",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "The Effect of Stroboscopic Visual Interruption-Based Balance Training on Muscle Mechanical Properties, Postural Control, and Gait in Individuals With Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT08005998",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary": "The goal of this clinical trial is to learn whether adding stroboscopic glasses (glasses that briefly and repeatedly block vision) to balance training improves balance, walking, and lower-leg muscle properties in adults aged 18-55 with multiple sclerosis (MS) who have mild to moderate disability (EDSS 0-4).\n\nThe main questions it aims to answer are:\n\n* Does stroboscopic balance training improve postural control (standing balance) more than standard balance training?\n* Does it improve walking and functional mobility?\n* Does it change the mechanical properties (tone, stiffness, elasticity) of the leg muscles, and are these changes related to balance and walking? Researchers will compare balance training with stroboscopic glasses to the same type of balance training without the glasses to see whether intermittently reducing vision helps people with MS rely more on their other senses (body position sense and inner-ear balance) to keep their balance.\n\nParticipants will:\n\n* Be randomly assigned to one of two groups\n* Attend supervised balance exercise sessions 2 times a week for 6 weeks (30-35 minutes per session)\n* Complete balance, walking, cognitive, and muscle measurements before and after the 6-week program",
+      "kind": "clinical_trial",
+      "external_id": "NCT08005998",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "research",
+        "rehabilitation",
+        "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "32029330a875c758",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Effects of Ocrevus in Relapsing Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT04387734",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary": "The purpose of this study is to test if people with relapsing multiple sclerosis (RMS) can improve ambulatory functions after one-year treatment with Ocrevus in comparison with other Disease Modifying Treatments (DMT). Sixty qualified individuals with RMS will be evenly assigned into two groups: Ocrevus and other DMT. Each group will receive the respective treatment following the FDA regulations over the one-year course. Their ambulatory functions will be assessed five times three months apart. In addition, they will receive brain MRI scans three times six months apart. Their ambulatory functions and MRI measurements will be compared between groups over time to fulfill the purposes of this study.",
+      "kind": "clinical_trial",
+      "external_id": "NCT04387734",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "8143ccdff063e595",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study of Orelabrutinib in Patients With Primary Progressive Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07067463",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with PPMS. Patients will be treated for approximately 30 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 705 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07067463",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
       "id": "a18721d52db3cf50",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -544,6 +599,25 @@
         "clinical_trial",
         "research",
         "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "6ceb707da195d965",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "tdCS Combined With Treadmill Training in Patients With Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT06986278",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "This clinical trial aims to evaluate the therapeutic effectiveness of transcranial direct current stimulation (tDCS), a non-invasive technique that modulates cortical excitability, in combination with gait training in patients with multiple sclerosis (MS). The study focuses on improving balance and walking ability, which are commonly impaired in this population. A randomized, triple-blind, controlled design will be used, comparing an active tDCS group with a sham stimulation group, both receiving the same gait training protocol. Outcomes will include functional and clinical measures related to mobility, balance, and fatigue. The project builds on previous meta-analytical evidence suggesting positive effects of tDCS in MS and aims to confirm these findings using an optimized stimulation protocol.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06986278",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "research",
+        "rehabilitation",
+        "symptoms"
       ],
       "status": "new"
     },
@@ -663,6 +737,25 @@
       "status": "new"
     },
     {
+      "id": "92a573e7955c9203",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study to Learn About the Safety of Diroximel Fumarate (DRF) and Dimethyl Fumarate (DMF) and Their Effects on Relapses in Pediatric Participants With Relapsing Forms of Multiple Sclerosis (RMS)",
+      "url": "https://clinicaltrials.gov/study/NCT07483632",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary": "In this study, researchers will learn more about the study drugs diroximel fumarate (DRF) and dimethyl fumarate (DMF) in children with MS who may be experiencing relapses.\n\nParticipants will be divided into 2 groups based on their weight:\n\n* Group A will include children who weigh 40 kilograms (kg) or less. They will receive DRF in both Part 1 and Part 2 of the study.\n* Group B will include children who weigh more than 40 kg. They will be randomly assigned to receive DRF, DMF, or fingolimod. Fingolimod is a drug already used to treat MS in adults. In Part 2, they will receive DRF.\n\nThis is a 2-part study. Part 1 treatment will last 96 weeks. Participants who complete Part 1 may move to Part 2. Part 2 is an extension period. Treatment will last another 96 weeks and will help researchers learn about the long-term safety and effects of treatment.\n\nThe main goal of the study is to learn about the safety of DRF and DMF and compare their effect on relapses and brain lesions with fingolimod.\n\nThe main questions researchers want to answer are:\n\n* How many participants have adverse events and serious adverse events?\n* How often do participants relapse after treatment with DRF and DMF compared to fingolimod?\n\nResearchers will take brain imaging scans to check for any new areas of brain inflammation and compare the brain lesions before and after treatment.\n\nResearchers will also measure the amount of drug in the blood to understand how the body processes it. To check safety, they will monitor participants' growth and development, and compare changes in heart tests, vital signs, and lab tests. They will also use rating scales to monitor depression symptoms.\n\nThe study will be done as follows:\n\nPart 1 (Treatment Period)\n\n* After screening, participants will join Part 1 and be divided into 2 groups based on their weight.\n* Participants in Group A will receive DRF.\n* Participants in Group B will be randomly assigned to receive either DRF, DMF, or fingolimod.\n* Neither the researchers nor the participants will know which drug or dose the participants will receive in Group B. Participants in Group B will also receive a placebo so they do not know which drug is being given. A placebo looks like a study drug but contains no real medicine.\n* All study drugs will be taken by mouth, once or twice a day. Participants who take DRF or DMF will start with a lower dose during the 1st week, then move to a standard dose.\n* Treatment in Part 1 will last for 96 weeks. Participants will have up to 11 study visits and 7 phone calls.\n* Participants who do not move onto Part 2 will also have a safety follow-up period of 4 to 8 weeks. This will include 1 study visit and 1 phone call.\n* The total length of Part 1, including the screening, treatment, and follow-up, will be up to 108 weeks.\n\nPart 2 (Extension Period)\n\n* Participants who complete Part 1 can move on to Part 2 of the study.\n* All participants in Part 2 will receive DRF by mouth for 96 weeks.\n* Participants will have up to 10 more study visits and 1 telephone call during treatment.\n* They will also have a 4-week safety follow-up, including 1 study visit and 1 phone call.\n* The total length of Part 2 will be up to 100 weeks.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07483632",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "symptoms"
+      ],
+      "status": "new"
+    },
+    {
       "id": "ad536dce6a17b3a5",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -679,6 +772,25 @@
         "regulatory",
         "research",
         "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "1f67ba43c3f47f6d",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Functional Outcomes From Diets in Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT05327322",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "summary": "The purpose of this study is to test the effects of two dietary interventions, glycemic load and calorie restriction, on physical function, cognition, pain, fatigue, mood, and anxiety in adults with multiple sclerosis (MS). The investigators will also explore the how the diet interventions impact inflammation, immunity, and metabolic biomarkers.",
+      "kind": "clinical_trial",
+      "external_id": "NCT05327322",
+      "score": 100,
+      "topics": [
+        "research",
+        "diagnosis",
+        "symptoms",
+        "nutrition"
       ],
       "status": "new"
     },
@@ -1524,24 +1636,6 @@
       "status": "new"
     },
     {
-      "id": "8143ccdff063e595",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study of Orelabrutinib in Patients With Primary Progressive Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07067463",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with PPMS. Patients will be treated for approximately 30 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 705 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07067463",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
       "id": "606dc37ab403c995",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1774,102 +1868,6 @@
         "rehabilitation",
         "symptoms",
         "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "ffbafde928a9fbe5",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Effect of Low Histamine-Based Modified Mediterranean Diet in Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07501520",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "summary": "This randomized controlled trial will evaluate the effects of a low histamine-based modified Mediterranean diet in adults with relapsing-remitting multiple sclerosis (RRMS). The study will compare three groups: a low-histamine modified Mediterranean diet, a traditional Mediterranean diet, and a control group without dietary intervention. The main outcomes include clinical measures such as disability status, fatigue, and quality of life, as well as blood markers including plasma histamine, diamine oxidase concentration, total antioxidant capacity, and oxidative stress indicators. The goal is to determine whether reducing dietary histamine within a Mediterranean diet pattern provides additional benefits beyond a traditional Mediterranean diet in improving symptoms and biological markers related to inflammation and oxidative stress in RRMS.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07501520",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "research",
-        "symptoms",
-        "quality_of_life",
-        "nutrition"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "4ff5fca853a608bf",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Blood Flow Restriction And Veterans With MS",
-      "url": "https://clinicaltrials.gov/study/NCT05433103",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "summary": "There currently is a lack of evidence to support exercise interventions in people with advanced disability due to MS (i.e., need assistance to walk or use a wheelchair). This project proposes to study a strength training program using blood flow restriction (BFR) in people with advanced disability due to MS. BFR uses a device that partially blocks blood flow to the exercising limb and causes a response in the muscle which can replicate the effects of high-intensity training using much lower intensities. This is ideal for people with MS who have advanced disability, as they often cannot tolerate higher intensity exercise due to severe weakness and fatigue. By studying BFR training in people with advanced disability due to MS, the investigators hope to help improve strength, mobility, fatigue, and quality of life in people with MS. This study will target enrollment of Veterans with MS, who tend to have more advanced disability than non-Veterans with MS.",
-      "kind": "clinical_trial",
-      "external_id": "NCT05433103",
-      "score": 100,
-      "topics": [
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "5d17791881bc210e",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Effects of CTAR and PNF Exercises on Swallowing in Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07726667",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "summary": "This study compares two exercise programs for people with multiple sclerosis (MS) who have trouble swallowing. One group did chin exercises against resistance (CTAR), and the other group did neck exercises based on a technique called proprioceptive neuromuscular facilitation (PNF). Both groups also received a sensory technique to help trigger swallowing.\n\nThe study tested whether these exercises could improve swallowing ability, swallowing speed, and quality of life related to eating and drinking. Participants were randomly assigned to one of the two exercise groups and were treated for 8 weeks, three times per week. Swallowing was assessed before and after treatment using validated questionnaires and a water-swallow test.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07726667",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "research",
-        "rehabilitation",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "681eeaaf50fb3c36",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Ocrelizumab Discontinuation in Relapsing Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT05285891",
-      "published_at": "2026-11-17T00:00:00+00:00",
-      "summary": "This study is a prospective, multi-center, randomized, double blinded, placebo-controlled study of OCR treatment-discontinuation in patients with early RMS. All eligible participants will be initiated on OCR using the standard approved administration schedule of two 300 mg infusions separated by 14 days (i.e., Days 0 and 14) for a total of 600 mg, followed by 600 mg infusions at Month 6,12, 18, and 24. At Month 24, participants will be randomized (2:1) to one of two Arms with randomized treatment beginning at Month 30: Arm 1: placebo infusions every 6 months; or Arm 2: OCR infusions every 6 months. The treatment period will be for a total of 60 months.",
-      "kind": "clinical_trial",
-      "external_id": "NCT05285891",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "30e56a2ca1e9488f",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "An Open-label Study of AZD0120 in Adults With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07224373",
-      "published_at": "2026-11-17T00:00:00+00:00",
-      "summary": "This trial is a Phase 1b, open-label, multi-center, clinical study of AZD0120, a BCMA/CD19 dual targeting CAR+ T-cell therapy, to evaluate the safety and tolerability in adult participants with relapsing and progessive Multiple Sclerosis.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07224373",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research"
       ],
       "status": "new"
     }

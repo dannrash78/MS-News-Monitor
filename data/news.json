@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:30:03.929924+00:00",
+  "updated_at": "2026-12-23T12:05:24.524541+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -511,6 +511,62 @@
       "status": "new"
     },
     {
+      "id": "8143ccdff063e595",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study of Orelabrutinib in Patients With Primary Progressive Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07067463",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with PPMS. Patients will be treated for approximately 30 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 705 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07067463",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "986e91c0b8595ecb",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "An Online Nurse-Led Purpose-Focused Group Program for Adult Women With Multiple Sclerosis: Effects on Meaning and Quality of Life",
+      "url": "https://clinicaltrials.gov/study/NCT07555015",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "The goal of this study is to learn how a six-week, nurse-led virtual group program may affect meaning in life and quality of life in adult women living with Multiple Sclerosis (MS). Many people with MS describe changes in identity, purpose, and daily life. This study will help researchers understand whether a structured group program can support women as they explore meaning and purpose while living with MS.\n\nThe main questions this study aims to answer are:\n\n* How does the program affect how participants search for meaning in life?\n* How does it affect their sense of life purpose or direction?\n* How does it affect their overall quality of life?\n\nThis study uses a single-group design. All participants will take part in the six-week virtual group program. The program is led by a registered nurse and focuses on guided reflection, values exploration, and group discussion.\n\nParticipants will:\n\n* Attend one virtual group session for one hour each week for six weeks\n* Take part in guided discussions and reflection exercises\n* Complete three online surveys: one before the program begins, one at Week 3, and one after Week 6\n* Use a computer, tablet, or phone to join all virtual sessions\n\nThe surveys will ask about:\n\n* How participants search for meaning in their lives\n* How much purpose and direction they feel\n* Their physical and emotional quality of life\n\nThere are no medications, invasive procedures, or in-person visits in this study.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07555015",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "rehabilitation",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "82a896805470fd55",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Vascular Mechanisms, Functional Outcomes, & Exercise Among Persons With Multiple Sclerosis With Hypertension",
+      "url": "https://clinicaltrials.gov/study/NCT06554340",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "The goal of this study is to determine if 12 weeks of cycling exercise training at home will improve three parameters: 1) blood pressure, 2) cognition, and 3) walking ability among persons with multiple sclerosis who have high blood pressure, when compared to a group that engages in a 12-week home-based stretching program.\n\nThe main questions this study aims to answer are:\n\n1. Can home-based cycling exercise training improve blood pressure by increasing blood vessel dilation in people with multiple sclerosis?\n2. Can cycling exercise training improve cognition and walking mobility in people with multiple sclerosis by improving blood pressure?\n\nThe investigators will compare home-based cycling training to stretching to see if cycling training improves cognition, walking mobility, blood pressure, and fitness in people with multiple sclerosis.\n\nParticipation in this study will take 13-14 weeks, with participants being randomized (like flipping a coin, a 50-50 chance of being in either group) to the home-based cycling training or the stretching group.\n\nAll participants will be asked to\n\n* Visit the laboratory two times, one before the beginning of the intervention (home-base training and stretching group) and one at the end of the intervention.\n* During visits, participants will complete tests related to cognition, walking mobility, blood pressure and fitness.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06554340",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "research",
+        "rehabilitation",
+        "symptoms"
+      ],
+      "status": "new"
+    },
+    {
       "id": "88a35367c7740b65",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -548,19 +604,39 @@
       "status": "new"
     },
     {
-      "id": "8143ccdff063e595",
+      "id": "b5aeeb3da87cf329",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study of Orelabrutinib in Patients With Primary Progressive Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07067463",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "summary": "Orelabrutinib is a CNS-penetrable BTK inhibitor. This is a phase 3, randomized, double-blind, parallel-group, multicenter study to evaluate the efficacy and safety of orelabrutinib compared with placebo in patients with PPMS. Patients will be treated for approximately 30 to 60 months, with a minimum treatment duration of 12 months. The study will enroll approximately 705 subjects in a 2:1 randomization (orelabrutinib: placebo), globally.",
+      "title": "Home Exercises in Patients Constantly Moving in a Wheelchair",
+      "url": "https://clinicaltrials.gov/study/NCT07978295",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary": "This study evaluated changes in pain, muscle stiffness, strength, body composition, and independence in daily activities over 12 months in 20 adults who use a wheelchair long term. All participants followed a home exercise program using the Active Tour Wheelchair device three times a week and received individualized dietary support. The researchers compared measurements taken before and after the program in the same participants. The study had no control group.",
       "kind": "clinical_trial",
-      "external_id": "NCT07067463",
+      "external_id": "NCT07978295",
+      "score": 100,
+      "topics": [
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "nutrition"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "43d34c20ec3be561",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07325292",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary": "This is a randomized, open-label, parallel, Phase 3 study with 2-arms for treatment.\n\nThe purpose of this study is to evaluate SC administration of frexalimab every 4 weeks (q4w) compared to IV administration of frexalimab q4w in male and female participants with RMS and nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with MS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria.\n\nStudy details include:\n\nThe study intervention duration will be 48 weeks (12 months) for Parts A and B combined. Optional Part C will last until the initiation of a long term safety study for Frexalimab.The follow up duration after the end of study intervention (in case of discontinuation) will be 6 months.\n\nThe number of scheduled visits (Parts A and B) will be 17 for participants receiving frexalimab SC or IV, with an on-site visit frequency of every month between Week 4 and Week 24 in Part A, then every 1 to 3 months in Part B, then every 6 months in Part C. Participants discontinuing treatment before the End of Study will have an additional 3 follow-up visits.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07325292",
       "score": 100,
       "topics": [
         "clinical_trial",
         "treatment",
+        "regulatory",
         "research"
       ],
       "status": "new"
@@ -618,6 +694,45 @@
         "research",
         "rehabilitation",
         "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "866c6b54902d018f",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Online Mindfulness-Based Cognitive Therapy for People With Multiple Sclerosis With Mild-Moderate Depression",
+      "url": "https://clinicaltrials.gov/study/NCT07742579",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "This study will use a waiting list randomized controlled trial design with a mixed-methods research approach, including both quantitative and qualitative methods. Randomization helps minimize research bias and controls for participant and contextual factors that might otherwise make interpretation of results challenging. We will recruit 152 people with multiple sclerosis (PwMS) with any type of MS, who also have mild-moderate depression, aged 18 or greater, and able to understand spoken and written English.\n\nFor the quantitative part, we will examine how much change in depression there is following mindfulness-based cognitive therapy (MBCT), as well as whether participants attend the course and complete study measures or not, and how much participants complete MBCT home practices. We will also examine how much change there is in fatigue, sleep pain, quality of life, and anxiety.\n\nFor the qualitative part of the study, we will use semi-structured interviews to explore participant experiences of online MBCT, how people used online MBCT, what worked, what didn't and why, how online MBCT impacted self-management of depression, and suggestions for improving the course to make it more relevant for PwMS with depression.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07742579",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "research",
+        "symptoms",
+        "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "f73021ccf778a19e",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "The Effects of Internet-Based and Supervised Exercise Programs in People With Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT06210581",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary": "The main aim of this study is resarch and compare the effects of supervised exercise programs and internet-based exercise programs, which have started to benefit from their effects in recent years, known for not requiring conditions such as transportation distance, cost and time, on motor disorders and quality of life in people with multiple sclerosis (MS). This study conducting for develop a new perspective on conventional physiotherapy and rehabilitation practices. Our study will be performed in people with MS with a high EDSS score, is seen as an important contribution for the literature.",
+      "kind": "clinical_trial",
+      "external_id": "NCT06210581",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "rehabilitation",
+        "quality_of_life"
       ],
       "status": "new"
     },
@@ -752,6 +867,25 @@
         "treatment",
         "research",
         "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "a999f5e330e95fc5",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Treatment of Participants With Primary or Secondary Progressive Multiple Sclerosis",
+      "url": "https://clinicaltrials.gov/study/NCT07477639",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary": "The goal of this clinical trial is to treat male and female participants with two types of Multiple Sclerosis (MS) called primary progressive or secondary progressive MS.\n\nThe main questions the trial aims to answer are the following:\n\n* Is TRX319 safe when administered to patients with progressive forms of MS?\n* At what dose does TRX319 work the best to treat participants with primary and or secondary progressive MS?\n* Is pre-conditioning (with Bendamustine) needed to allow TRX319 to better treat participants with primary and/or secondary progressive MS?\n\nParticipants will be asked to be on study for up 1 year and may receive up to 3 total administrations of TRX319. While on study, participants will have blood tests and other assessments (MRI scans and lumbar punctures) done to understand the safety of TRX319 and how it may benefit their multiple sclerosis.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07477639",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "treatment",
+        "regulatory",
+        "research"
       ],
       "status": "new"
     },
@@ -1064,25 +1198,6 @@
       "status": "new"
     },
     {
-      "id": "b5aeeb3da87cf329",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Home Exercises in Patients Constantly Moving in a Wheelchair.",
-      "url": "https://clinicaltrials.gov/study/NCT07978295",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "summary": "This study evaluated changes in pain, muscle stiffness, strength, body composition, and independence in daily activities over 12 months in 20 adults who use a wheelchair long term. All participants followed a home exercise program using the Active Tour Wheelchair device three times a week and received individualized dietary support. The researchers compared measurements taken before and after the program in the same participants. The study had no control group.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07978295",
-      "score": 100,
-      "topics": [
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "nutrition"
-      ],
-      "status": "new"
-    },
-    {
       "id": "cfa3269c1f960d58",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1361,25 +1476,6 @@
         "rehabilitation",
         "symptoms",
         "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "43d34c20ec3be561",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07325292",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "summary": "This is a randomized, open-label, parallel, Phase 3 study with 2-arms for treatment.\n\nThe purpose of this study is to evaluate SC administration of frexalimab every 4 weeks (q4w) compared to IV administration of frexalimab q4w in male and female participants with RMS and nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with MS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria.\n\nStudy details include:\n\nThe study intervention duration will be 48 weeks (12 months) for Parts A and B combined. Optional Part C will last until the initiation of a long term safety study for Frexalimab.The follow up duration after the end of study intervention (in case of discontinuation) will be 6 months.\n\nThe number of scheduled visits (Parts A and B) will be 17 for participants receiving frexalimab SC or IV, with an on-site visit frequency of every month between Week 4 and Week 24 in Part A, then every 1 to 3 months in Part B, then every 6 months in Part C. Participants discontinuing treatment before the End of Study will have an additional 3 follow-up visits.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07325292",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research"
       ],
       "status": "new"
     },
@@ -1767,107 +1863,6 @@
         "clinical_trial",
         "treatment",
         "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "08666eb278073f63",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Monthly Monitoring of Plasma NfL in Treated Relapsing-remitting Multiple Sclerosis to Detect Persistent Infraclinical Disease Activity",
-      "url": "https://clinicaltrials.gov/study/NCT07292480",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "summary": "Reference MRI scan is recommended 6 months after treatment onset in patients with multiple sclerosis (MS), and follow-up scans at 12 months later to monitor subclinical activity. When monitoring treatment response in patients treated with disease modifying treatments (DMTs), the measurement of new or enlarging T2/FLAIR hyperintense lesions (NELs) is the preferred MRI method supplemented by contrast-enhancing lesions (CELs) for monitoring treatment response. However, some studies have suggested the deposition of gadolinium-based contrast agents in the basal ganglia and dentate nucleus of patients who underwent serial MRI acquisitions. Although significant clinical consequences of these deposits have not been demonstrated, further studies are required to better understand the potential long-term biological and clinical effects of gadolinium administration. To circumvent this potential risk, several recommendations suggested avoiding unnecessary use of gadolinium for follow-up scans. New sequences are also developed to replace gadolinium injection for the detection of active lesions. Moreover, MRI remains costly and time-consuming. In addition, systematic yearly MRI monitoring is not adapted to detect silent active lesions. This can delay identification of treatment failure and increase the risk of relapses and disability worsening, especially in the context of escalation therapy.\n\nTherefore, biological markers could allow more frequent analysis of disease activity and detect treatment failure earlier than classical clinical and MRI monitoring. Their use would greatly help clinicians to switch for high efficacy treatments (HET) and avoid potential relapses.\n\nMeasurement of a structural axonal protein, neurofilament, in serum or plasma has shown promise as a marker of neuroaxonal injury and a measure of treatment response. In MS, cerebrospinal fluid (CSF) neurofilament-light chain (NfL) is also increased and is positively associated with MRI lesion load and disability scores and is a marker of treatment response.\n\nWThe study authors hypothesize that monthly plasma neurofilament-light chain (pNfL) monitoring can sensitively highlight subclinical (radiological disease activity) RDA by performing early MRI scans to confirm EDA and lead to timely treatment escalation.\n\nThe main objective of this study is to compare the time to EDA in both arms (monthly pNfL monitoring vs. standard care with regular MRI scans), in patients with EDA.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07292480",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research",
-        "nutrition"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "b8dc477b243f7fe0",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Inspiratory Muscle Training in Individuals With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07672535",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS) is a chronic disease affecting the central nervous system, characterized by inflammation, demyelination, and axonal degeneration, and primarily affects young adults. Muscle weakness, sensory disturbances, spasticity, pain, visual impairment, ataxia, fatigue, cognitive dysfunction, and respiratory complications are among the most commonly reported symptoms in individuals with MS. Although inspiratory muscle training has been shown to have beneficial effects in individuals with MS, the effects of different inspiratory muscle training intensities on respiratory muscle strength and pulmonary function have not been sufficiently investigated.\n\nThe primary aim of this study is to investigate the effectiveness and clinical feasibility of high-intensity interval inspiratory muscle training in individuals with MS. The secondary aim is to compare the effects of high-intensity interval inspiratory muscle training, low-intensity inspiratory muscle training, and conventional rehabilitation on respiratory muscle strength, pulmonary function, cough effectiveness, exercise capacity, lower extremity functional muscle strength, balance, fatigue, dysphagia severity, sleep quality, and quality of life in individuals with MS.\n\nParticipants will be randomly assigned to one of three groups: a high-intensity interval inspiratory muscle training group, a low-intensity inspiratory muscle training group, or a conventional rehabilitation group. All three groups will receive conventional rehabilitation, while the inspiratory muscle training groups will additionally receive their respective inspiratory muscle training programs. This study aims to be the first randomized controlled trial to evaluate the effects of high-intensity interval inspiratory muscle training in individuals with MS.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07672535",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "21d246f6aa68d659",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Effect of a Mobile Health App on Pain and Quality of Life in Patients With Neuropathic Pain in Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT06982742",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "summary": "Multiple sclerosis (MS) is a chronic autoimmune disease affecting the central nervous system, leading to inflammation, neurodegeneration, and a range of physical and invisible symptoms. Among these, neuropathic pain significantly impairs quality of life but is often overlooked. Neuropathic pain in MS is associated with increased central sensitivity, neuroinflammation, and lifestyle factors such as unhealthy diet, physical inactivity, poor sleep, stress, and smoking. While pharmacological treatments are commonly used, they often provide limited long-term relief and may carry risks such as dependence and side effects.\n\nGrowing evidence highlights the importance of non-pharmacological, self-management interventions that promote lifestyle changes. Digital health technologies, particularly mobile health (mHealth) applications, have emerged as accessible tools to support self-management, allowing individuals to take an active role in managing their symptoms and improving their well-being. However, existing mHealth applications often lack scientifically validated content, do not specifically address neuropathic pain, and have limited user-centered design features.\n\nThis study aims to develop a self-management-based mHealth application tailored for patients with MS experiencing neuropathic pain. Grounded in Bandura's Social Cognitive Theory, the application will provide educational content, symptom tracking, goal-setting tools, and behavior change strategies covering topics such as nutrition, physical activity, sleep hygiene, stress management, and smoking cessation. The application seeks to improve self-efficacy, reduce pain intensity, and enhance quality of life.\n\nThe study will be conducted as a randomized controlled trial. Participants will be randomly assigned to an intervention group (using the mHealth application for eight weeks) or a control group (receiving standard care). Primary outcomes include changes in pain intensity and quality of life. The study hypothesizes that using the mobile application will reduce pain intensity and improve quality of life compared to standard care.\n\nAdditionally, the study sets measurable success criteria for the development and evaluation of the application, including expert and user evaluations of content quality, usability, and user satisfaction. The findings aim to contribute to the literature on integrative pain management and demonstrate the",
-      "kind": "clinical_trial",
-      "external_id": "NCT06982742",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life",
-        "nutrition"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "fe045e96df061179",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study to Evaluate the Efficacy and Safety of Ocrelizumab in Adults With Primary Progressive Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT04035005",
-      "published_at": "2026-11-19T00:00:00+00:00",
-      "summary": "This study will evaluate the efficacy and safety of ocrelizumab (Ocrevus®) compared with placebo in participants with primary progressive multiple sclerosis (PPMS), including participants later in their disease course. This study will consist of the following phases: screening, double-blind treatment, an optional post-double-progression ocrelizumab (PDP OCR) treatment, follow-up 1 (FU1), an optional open-label extension (OLE), and follow-up 2 (FU2).",
-      "kind": "clinical_trial",
-      "external_id": "NCT04035005",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "63c19901ca93ec88",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Effectiveness of Home-Based Exercise and Brain Stimulation for Reducing Fatigue in Patients With Multiple Sclerosis",
-      "url": "https://clinicaltrials.gov/study/NCT07567989",
-      "published_at": "2026-11-18T00:00:00+00:00",
-      "summary": "This randomized, double-blind, parallel-group clinical trial aims to assess the effectiveness of a combined intervention consisting of a home-based therapeutic exercise program and transcranial direct current stimulation (tDCS) for the management of fatigue in patients with multiple sclerosis (MS). Fatigue is one of the most disabling and prevalent symptoms in MS, significantly impacting patients' quality of life and functional independence.\n\nParticipants diagnosed with MS who meet inclusion criteria will be randomized into two groups:\n\nGroup 1: Home-based therapeutic exercise plus sham (placebo) tDCS\n\nGroup 2: Home-based therapeutic exercise plus active tDCS\n\nThe intervention will span a defined period, with tDCS sessions applied over the dorsolateral prefrontal cortex (DLPFC) using a standard montage and parameters validated in previous studies. The sham stimulation group will follow identical procedures without active current delivery, preserving blinding for participants and evaluators.\n\nThe therapeutic exercise program is designed to be feasible for home implementation, targeting key domains affected in MS such as strength, endurance, balance, and mobility. Exercises will be prescribed based on individual patient assessments and progressively adjusted throughout the intervention period.\n\nPrimary outcome measures will include functional capacity, evaluated through the Six-Minute Walk Test (6MWT), and fatigue levels, assessed via the Fatigue Severity Scale (FSS) and a Visual Analogue Scale (VAS) for fatigue. Secondary observations may include adherence rates to the exercise program and subjective reports of tolerability and perceived benefits.\n\nThis trial seeks to explore whether combining a physical intervention (exercise) with a neuromodulation technique (tDCS) can offer additive benefits in managing fatigue, beyond what exercise alone provides. The ultimate goal is to develop accessible, non-pharmacological treatment strategies to improve daily functioning and quality of life for individuals living with multiple sclerosis.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07567989",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
       ],
       "status": "new"
     }

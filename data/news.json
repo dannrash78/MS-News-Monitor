@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:40:06.135467+00:00",
+  "updated_at": "2026-12-28T14:00:09.825994+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -572,7 +572,7 @@
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
       "title": "The Effect of Stroboscopic Visual Interruption-Based Balance Training on Muscle Mechanical Properties, Postural Control, and Gait in Individuals With Multiple Sclerosis",
       "url": "https://clinicaltrials.gov/study/NCT08005998",
-      "published_at": "2026-12-21T00:00:00+00:00",
+      "published_at": "2026-12-22T00:00:00+00:00",
       "summary": "The goal of this clinical trial is to learn whether adding stroboscopic glasses (glasses that briefly and repeatedly block vision) to balance training improves balance, walking, and lower-leg muscle properties in adults aged 18-55 with multiple sclerosis (MS) who have mild to moderate disability (EDSS 0-4).\n\nThe main questions it aims to answer are:\n\n* Does stroboscopic balance training improve postural control (standing balance) more than standard balance training?\n* Does it improve walking and functional mobility?\n* Does it change the mechanical properties (tone, stiffness, elasticity) of the leg muscles, and are these changes related to balance and walking? Researchers will compare balance training with stroboscopic glasses to the same type of balance training without the glasses to see whether intermittently reducing vision helps people with MS rely more on their other senses (body position sense and inner-ear balance) to keep their balance.\n\nParticipants will:\n\n* Be randomly assigned to one of two groups\n* Attend supervised balance exercise sessions 2 times a week for 6 weeks (30-35 minutes per session)\n* Complete balance, walking, cognitive, and muscle measurements before and after the 6-week program",
       "kind": "clinical_trial",
       "external_id": "NCT08005998",
@@ -582,6 +582,24 @@
         "research",
         "rehabilitation",
         "symptoms"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "782aa6a48a2c6b44",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study of Treatment Patterns and Annualized Relapse Rate in Multiple Sclerosis Patients Who Escalate Versus Continue Disease-Modifying Therapies Following Relapse",
+      "url": "https://clinicaltrials.gov/study/NCT07743281",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "The aim of this study was to describe real-world treatment patterns after relapsing on platform disease-modifying therapies (DMTs) in terms of proportions of patients who remain on platform DMTs or escalate to high-efficacy DMTs, as well as time to switching DMTs after relapse. Clinical effectiveness was characterized by comparing treatment failure rates in patients who escalate to high-efficacy DMTs versus those who remain on platform DMTs following initial relapse.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07743281",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research"
       ],
       "status": "new"
     },
@@ -1198,6 +1216,25 @@
       "status": "new"
     },
     {
+      "id": "57002dba1dc63868",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Study of Ocrelizumab Administered Subcutaneously in Participants With Multiple Sclerosis Who Switch From an Approved Anti-CD20 Therapy",
+      "url": "https://clinicaltrials.gov/study/NCT07609719",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "summary": "The purpose of this study is to assess the imaging biomarkers, patient outcomes, safety, tolerability, and treatment satisfaction of ocrelizumab (OCR) combined with recombinant human hyaluronidase (rHuPH20) administered subcutaneously (SC) in participants with relapsing multiple sclerosis (RMS) or primary progressive multiple sclerosis (PPMS) after switching from another anti-cluster of differentiation 20 (aCD20) therapy approved for RMS (ofatumumab SC, ublituximab-xiiy intravenous \\[IV\\], ocrelizumab IV) or PPMS (ocrelizumab IV).",
+      "kind": "clinical_trial",
+      "external_id": "NCT07609719",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research",
+        "diagnosis"
+      ],
+      "status": "new"
+    },
+    {
       "id": "cfa3269c1f960d58",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -1268,6 +1305,24 @@
         "rehabilitation",
         "symptoms",
         "quality_of_life"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "a9e314e181912b99",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "A Pharmacokinetics (PK), Pharmacodynamics (PD), Safety and Tolerability Study of Fenebrutinib in Children and Adolescents With Relapsing Multiple Sclerosis (RMS)",
+      "url": "https://clinicaltrials.gov/study/NCT07161258",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary": "This open label, single arm study will evaluate the PK and PD effects of fenebrutinib in children and adolescents with RMS aged between 10 and \\< 18 years.\n\nThis study consists of a Dose Exploration Period and an Optional Extension Period. Eligible participants may choose to continue treatment with fenebrutinib in the optional extension period after completing the dose exploration period.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07161258",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "regulatory",
+        "research"
       ],
       "status": "new"
     },
@@ -1513,25 +1568,6 @@
         "research",
         "symptoms",
         "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "57002dba1dc63868",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "A Study of Ocrelizumab Administered Subcutaneously in Participants With Multiple Sclerosis Who Switch From an Approved Anti-CD20 Therapy",
-      "url": "https://clinicaltrials.gov/study/NCT07609719",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "summary": "The purpose of this study is to assess the imaging biomarkers, patient outcomes, safety, tolerability, and treatment satisfaction of ocrelizumab (OCR) combined with recombinant human hyaluronidase (rHuPH20) administered subcutaneously (SC) in participants with relapsing multiple sclerosis (RMS) or primary progressive multiple sclerosis (PPMS) after switching from another anti-cluster of differentiation 20 (aCD20) therapy approved for RMS (ofatumumab SC, ublituximab-xiiy intravenous \\[IV\\], ocrelizumab IV) or PPMS (ocrelizumab IV).",
-      "kind": "clinical_trial",
-      "external_id": "NCT07609719",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "regulatory",
-        "research",
-        "diagnosis"
       ],
       "status": "new"
     },
@@ -1827,42 +1863,6 @@
         "rehabilitation",
         "symptoms",
         "quality_of_life"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "33603fb7ddc42b56",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Evaluation of the Impact of Virtual Park on Training Motivation in Adult Patients",
-      "url": "https://clinicaltrials.gov/study/NCT07616050",
-      "published_at": "2026-11-23T00:00:00+00:00",
-      "summary": "The purpose of this clinical study is to evaluate the feasibility, usability, and motivational impact of VirtualPark, a virtual reality-based dual-task rehabilitation system, in adults with neurological and age-related conditions.\n\nVirtualPark is a virtual reality application designed to deliver cognitive exercises during cycling training using a commercially available ergometer (THERA-Trainer Tigo). The system integrates physical and cognitive tasks in simulated real-life environments.\n\nThe intervention integrates motor and cognitive training tasks targeting domains such as attention, inhibition, working memory, and navigation.\n\nThis is a prospective, multicenter, randomized, cross-over pilot study. It will compare cycling training performed with and without virtual reality. Participants will complete both intervention conditions over a 4-week period separated by a wash-out phase with standard rehabilitation activities. The order of conditions will be randomized.\n\nThe study will assess motivation during rehabilitation training, usability and user experience of the system, as well as exploratory effects on cognitive and motor performance, functional abilities, perceived exertion, and safety.\n\nThe study will enroll adult participants (≥18 years) with conditions such as stroke, Parkinson's disease, multiple sclerosis, amyotrophic lateral sclerosis, mild cognitive impairment, spinal cord injury, and frail older adults.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07616050",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "research",
-        "rehabilitation"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "93b6a1d39839d9b5",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Safety and Efficacy of AV078 in Participants With Tuberous Sclerosis Complex (TSC) Refractory Epilepsy (RESTOR-1)",
-      "url": "https://clinicaltrials.gov/study/NCT07680322",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "summary": "This Phase 2, randomized, double-blind, placebo-controlled study will evaluate the safety, tolerability, and efficacy of oral AV078 in participants with refractory epilepsy due to tuberous sclerosis complex (TSC). Approximately 42 participants will be randomized in a 5:1 ratio to receive AV078 or placebo.\n\nThe study will include a Screening Period collecting 4 weeks of pre-treatment Baseline data on seizure frequency, and progress to a 12-week Treatment Period, followed by an in person final follow-up visit approximately 2 weeks after the last dose.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07680322",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "research"
       ],
       "status": "new"
     }

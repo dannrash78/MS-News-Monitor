@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:24:22.972755+00:00",
+  "updated_at": "2026-12-30T12:39:45.651531+00:00",
   "articles": [
     {
       "id": "6a4e64b11a3d0fd8",
@@ -511,6 +511,28 @@
       "status": "new"
     },
     {
+      "id": "77961c003505840f",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Evaluation of an Online, On Demand Multimodal Wellness Program to Reduce Fatigue and Improve Quality of Life in Progressive Multiple Sclerosis.",
+      "url": "https://clinicaltrials.gov/study/NCT07831928",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "summary": "See if you are eligible\n\nLink to DEW Screening Survey:\n\nhttps://redcap.icts.uiowa.edu/redcap/surveys/?s=PT4LNNFXHW8D7W8A\n\nThe goal of this clinical trial is to learn if an online wellness program can lower fatigue and improve mood and quality of life in people with progressive multiple sclerosis who are 45 to 70 years old and are experiencing significant fatigue disability.\n\nThe main questions it aims to answer are:\n\n* Does the online wellness program lower fatigue after 3 months and further lower fatigue after 6 months?\n* Does the online wellness program improve anxiety, depression, and quality of life after 3 months and lead to additional improvements after 6 months? Researchers will compare participants who receive immediate access to the online wellness program with participants who continue their usual care and receive access to the program after the study ends.\n\nParticipants will:\n\n* Complete online surveys at the start of the study, at 3 months, and at 6 months. Each survey session takes less than 1 hour.\n* Complete a 7-day run-in period before randomization to confirm their interest and ability to complete study activities.\n* Be assigned by chance to either the online wellness program group or the wait-list control group.\n\nParticipants in the online wellness program group will:\n\n* Receive access to the \"Creating Health\" online course through the University of Iowa Canvas platform.\n* Work through five self-paced education modules over 6 months. Topics include nutrition, stress management, and physical activity.\n* Have access to monthly group coaching calls by Zoom.\n* Have access to an online exercise platform.\n* Have access to email and text support from the study team.\n\nParticipants in the wait-list control group will:\n\n* Continue their usual diet, lifestyle, and medical care during the 6-month study period.\n* Complete the same study surveys as the intervention group.\n* Receive full access to the online wellness program, online exercise platform and support materials after completing their final 6-month surveys.\n\nAt the end of the study, all participants will complete final surveys about their symptoms, quality of life, and their experience with the program. Active study participation ends after the 6-month assessments are completed.\n\nSee if you are eligible\n\nLink to DEW Screening Survey:\n\nhttps://redcap.icts.uiowa.edu/redcap/surveys/?s=PT4LNNFXHW8D7W8A",
+      "kind": "clinical_trial",
+      "external_id": "NCT07831928",
+      "score": 100,
+      "topics": [
+        "clinical_trial",
+        "regulatory",
+        "research",
+        "rehabilitation",
+        "symptoms",
+        "quality_of_life",
+        "nutrition"
+      ],
+      "status": "new"
+    },
+    {
       "id": "8143ccdff063e595",
       "source_id": "clinicaltrials-ms",
       "source": "ClinicalTrials.gov – Multiple Sclerosis",
@@ -600,6 +622,24 @@
         "treatment",
         "regulatory",
         "research"
+      ],
+      "status": "new"
+    },
+    {
+      "id": "5a0c8409a5e07492",
+      "source_id": "clinicaltrials-ms",
+      "source": "ClinicalTrials.gov – Multiple Sclerosis",
+      "title": "Cohort Study on Neuroimmune Diseases in the Reproductive Age",
+      "url": "https://clinicaltrials.gov/study/NCT07653984",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary": "Neuroimmune diseases are more prevalent among women of reproductive age. Studies have shown that neuroimmune diseases may impact fertility. Therefore, effective management of neuroimmune diseases during pregnancy is particularly important. This study included a follow-up period of up to five years in patients with pregnancy-associated neuroimmune disorders. Data collected included relapse frequency, symptomatology, imaging findings, treatment regimens, peripheral blood profiles, EDSS scores, and MRI results. In addition, maternal drug concentrations, postpartum relapse rates, and neonatal development were monitored after delivery. Following the successful completion of the five-year follow-up, the research team plans to continue the prospective epidemiological study with ten-year follow-up phases. The aim of this study is to generate detailed clinical data on pregnancy-associated autoimmune diseases and to equip clinicians with evidence-based strategies for optimizing disease management during the reproductive age.",
+      "kind": "clinical_trial",
+      "external_id": "NCT07653984",
+      "score": 100,
+      "topics": [
+        "treatment",
+        "research",
+        "symptoms"
       ],
       "status": "new"
     },
@@ -1821,48 +1861,6 @@
         "treatment",
         "research",
         "rehabilitation"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "f463367ca2fa7a2e",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "McArdle Sign Study",
-      "url": "https://clinicaltrials.gov/study/NCT07956247",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "summary": "The goal of this preliminary study, being conducted preparatory to future research, is to evaluate the sensitivity of a torque cell device to measure finger extensor strength combined with a motorized lever that forces the fingers through an arc of approximately 60 degrees (from extended to flexed) in detection of McArdle sign. McArdle sign is a specific sign of multiple sclerosis wherein muscles, in particular finger extensors, become transiently weaker with neck flexion compared to neck extension; the PI previously studied and published on this phenomenon with a similar first generation device without a motorized lever and now wishes to evaluate the new device compared to clinical assessment in patients with MS, stratified according to degree of baseline weakness and clinical degree of McArdle sign. The investigators don't plan to publish the data from this study directly, but plan to retain the data from this study and combine with additional data to be collected in future studies to be submitted to the IRB-HSR to further the general goals of the program: to understand the phenomenon of McArdle sign and its application to diagnosis, predicting response to treatment, serving as outcome measure in patients with MS.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07956247",
-      "score": 100,
-      "topics": [
-        "treatment",
-        "research",
-        "diagnosis",
-        "symptoms"
-      ],
-      "status": "new"
-    },
-    {
-      "id": "549c53c2bcc8a76c",
-      "source_id": "clinicaltrials-ms",
-      "source": "ClinicalTrials.gov – Multiple Sclerosis",
-      "title": "Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis: ExeRVIEM III",
-      "url": "https://clinicaltrials.gov/study/NCT07738120",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "summary": "TITLE: Immersive Virtual Reality and Exercise Programs in Multiple Sclerosis: ExeRVIEM III. INTRODUCTION: Multiple sclerosis (MS) is a chronic neuroimmunological and degenerative disease characterized by demyelination within the central nervous system. Its clinical course involves motor impairment, sensory disturbances, cognitive dysfunction, and a progressive decline in functional independence. MS is one of the leading causes of non-traumatic disability in young adults. This highlights the considerable impact of the disease, both in terms of healthcare burden and healthcare expenditure. Within this context, therapeutic exercise has evolved from being considered potentially harmful to being recognized as a safe and effective intervention capable of improving gait, balance, cardiorespiratory fitness, fatigue, and quality of life in people with MS. A model has been proposed for prescribing and progressing exercise at different stages of MS: passive range-of-motion exercises designed for patients with the most severe symptoms, a second stage incorporating active muscle-strengthening exercises, and finally, integrated exercise programs that incorporate strength, endurance, balance, and coordination training. Evidence from systematic reviews and meta-analyses shows that structured exercise (including high-intensity protocols when performed under supervision) is safe and can improve functional outcomes. Our ExeRVIEM III project (Physiotherapy program with High-Intensity Exercise Program and Immersive Virtual Reality in Multiple Sclerosis) represents a novel strategy to facilitate rehabilitation exercise programs using head-mounted virtual reality displays. HYPOTHESIS: The ExeRVIEM III project, based on training physical function in people with MS, is feasible and safe, and could have a potential clinical impact in the motor and cognitive domains, as well as applicability in community settings, such as patient associations. GENERAL OBJECTIVES: 1.1 To design and implement an ExeRVIEM III exercise program/protocol for people with MS. 1.2 To evaluate the safety of the high-intensity virtual reality exercise program. SPECIFIC OBJECTIVES: 2.1 To analyze the possible changes in disability, functional variables, cognitive domains and biomarkers in the short and medium term in people who attend a patient association and carry out the ExeRVIEM III exercise program for people with MS. METHODOLOGY: A randomized controlled trial, double-arm (experimental and control group) study will be conducted at a patient association (Santiago de Compostela, Spain). The intervention will consist of an 6-month supervised virtual rehabilitation program, with two weekly sessions on alternate days, in addition to the standard rehabilitation prescribed by the patient association clinical team (physiotherapy, occupational therapy, and cognitive training sessions). An inmersive virtual reality (IVR) body combat exercise videogame will be used, administered via a virtual reality headset. In accordance with clinical guidelines for IVR, sessions will be intentionally brief (10 minutes) to minimize cybersickness and excessive fatigue. Assessments will be conducted at baseline (week 0) and immediately after the intervention (week 24). Demographic and clinical data will also be collected, including sex, age, comorbidities, disease duration, MS subtype, and pharmacological treatment. Assessments will be conducted at the patient association and in the Neurology Department of the referral hospital. Feasibility, safety, strength parameters, dual-task performance and fatigue levels assessments will be performed at the patient association by physiotherapists, while the remaining assessments will be completed at the hospital by a neurologist specializing in MS. The content of the assessments will be: Patient characteristics that will include data on age, sex, years since diagnosis, MS subtype, and pharmacological treatment. Feasibility: Number of virtual sessions attended by each participant (adherence rate via registration sheet). Rate Perceived Effort using the modified Borg scale, which measures the level of perceived exertion on a scale of 0 to 10 from no effort to maximum effort. Safety: adverse events using the Simulator Sickness Questionnaire (SSQ).Strength parameters using Five times sit to stand test (FTSST) and handgrip test. Functional mobility will be assessed using Timed and Go test (TUG) and with dual task performance using TUG-cog. Level of fatigue using the Fatigue Severity Scale (FSS). Level of disability: using the Expanded Disability Status Scale (EDSS).Gait will be evaluated using the 25Foot Walk Test (25FWT). Manual dexterity will be assessed using 9-Hole Peg Test (9HPT). Cognitive domains evaluated by the Symbol Digit Modalities Test (SDMT)Axonal injury biomarker evaluated by Neurofilament light chain (sNfL) concentrations.",
-      "kind": "clinical_trial",
-      "external_id": "NCT07738120",
-      "score": 100,
-      "topics": [
-        "clinical_trial",
-        "treatment",
-        "regulatory",
-        "research",
-        "diagnosis",
-        "rehabilitation",
-        "symptoms",
-        "quality_of_life"
       ],
       "status": "new"
     }
